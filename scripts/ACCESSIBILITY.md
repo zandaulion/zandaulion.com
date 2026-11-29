@@ -63,9 +63,11 @@ WCAG conformance or replace assistive-technology testing with actual users.
 `plate-privacy.html`. `scripts/privacy_hashes.json` records the preserved SHA-256
 of each notice and its original `index.css` / `main.js` assets. The ordinary site
 check rejects missing routes or changed bytes and, with `--url`, compares served
-notices with source. Site generation never rewrites these files. Keep website
-presentation changes in the newer workshop/project assets. A deliberate policy
-change requires reviewing the affected content and the baseline update together.
+notices with source. Site generation never rewrites these files. The notices and
+terms pages use the workshop chrome (`workshop.css`, `project.css`, `legal.css`,
+`project.js`); `index.css` and `main.js` stay hashed but are no longer the notices'
+script. A deliberate policy or presentation change requires reviewing the affected
+content and the baseline update together.
 
 References: [W3C labels](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html),
 [W3C reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html),
