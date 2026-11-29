@@ -1,5 +1,5 @@
 // Shared workshop chrome and gallery, used only by project pages.
-// Privacy notices intentionally keep their existing files and presentation.
+// Also used by the app privacy notices and terms pages, styled by legal.css.
 const projectRoot = new URL('./', document.currentScript.src);
 const projectLocale = window.ZandaulionLocales.find(locale => locale.lang === document.documentElement.lang) || window.ZandaulionLocales[0];
 const projectHome = new URL(projectLocale.path ? `${projectLocale.path}/index.html` : 'index.html?lang=en-US', projectRoot).href;

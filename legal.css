@@ -1,0 +1,24 @@
+/* Workshop presentation for the app privacy notices and terms pages.
+   Loaded after index.css, workshop.css and project.css; it only restyles the
+   legal text column and leaves the published wording untouched. */
+/* Legal pages are English-only, so they skip the language picker that right-aligns project-page navigation. */
+.site-header nav { justify-content: flex-end; }
+.privacy-content { max-width: 820px; margin: 0 0 80px; padding: 0; background: transparent; border: 0; border-radius: 0; box-shadow: none; }
+.privacy-content h1 { font-size: clamp(34px, 4vw, 52px); font-weight: 500; letter-spacing: -1.6px; line-height: 1.1; margin: 0 0 28px; overflow-wrap: anywhere; }
+.privacy-content h2 { font-size: 27px; font-weight: 500; letter-spacing: -.6px; line-height: 1.25; margin: 44px 0 16px; }
+.privacy-content h3 { font-size: 20px; font-weight: 500; margin: 28px 0 12px; }
+.privacy-content p, .privacy-content ul, .privacy-content ol, .privacy-content blockquote { color: var(--muted); font-size: 16px; line-height: 1.85; margin: 0 0 16px; }
+.privacy-content ul, .privacy-content ol { padding-inline: 23px 0; }
+.privacy-content li { padding-inline: 3px 0; margin-bottom: 4px; }
+.privacy-content li::marker { color: var(--orange); }
+.privacy-content strong, .privacy-content th { color: var(--ink); font-weight: 600; }
+.privacy-content a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.privacy-content a:hover { color: var(--orange); }
+.privacy-content code { font-size: .92em; background: var(--sage); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+.privacy-content blockquote { border-inline-start: 2px solid var(--orange); padding-inline: 16px 0; margin-inline: 0; }
+.privacy-content table { color: var(--muted); }
+.privacy-content hr { border: 0; border-top: 1px solid var(--line) !important; }
+@media (max-width: 700px) {
+  .privacy-content h1 { letter-spacing: -1px; }
+  .privacy-content h2 { font-size: 23px; margin-top: 36px; }
+}

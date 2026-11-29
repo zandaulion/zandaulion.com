@@ -1,4 +1,4 @@
-/* Workshop presentation for project pages. Privacy pages retain their original assets. */
+/* Workshop presentation for project pages and, with legal.css, the app privacy and terms pages. */
 :root, [data-theme="light"] {
   --bg-main: #f7f5ee; --bg-card: #f0f0e7; --bg-card-hover: #e6ecdd;
   --text-main: #223f35; --text-muted: #5f6962;
