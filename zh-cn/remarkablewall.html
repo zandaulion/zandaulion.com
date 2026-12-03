@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard commit b383cb1 (2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard 把 reMarkable 2 变成一块无线墙面显示屏，显示天气、日程和家里的温度。平板每 30 分钟醒来一次，从家庭网络下载一张新图片，然后再次进入睡眠。">
@@ -63,9 +63,10 @@
                     <h1>reMarkable Wall Dashboard</h1>
                     <p class="project-lead">把 reMarkable 2 挂在墙上，让它显示天气、你的日程和家里有多暖和。</p>
                     <div class="project-links">
-                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-primary" target="_blank" rel="noopener noreferrer">在 GitHub 上查看</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">下载最新版本</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-outline" target="_blank" rel="noopener noreferrer">在 GitHub 上查看</a>
                     </div>
-                    <p class="availability-note">reMarkable Wall Dashboard 是自托管的：家庭网络中的一台电脑负责绘制图片，平板只负责下载。</p>
+                    <p class="availability-note">reMarkable Wall Dashboard 是自托管的：家庭网络中的一台电脑（例如 Raspberry Pi）负责绘制图片，平板只负责下载。</p>
                 </div>
                 <img src="../assets/RemarkableWallDashboard/card.jpg" alt="reMarkable 2 上的演示仪表板，旁边放大显示家中温度卡片" class="project-hero-image hero-wide" width="1600" height="900">
             </div>
@@ -93,16 +94,25 @@
 
                 <h2>它是如何运作的</h2>
                 <ol>
-                    <li><strong>绘制图片。</strong> 家里的一台电脑每 15 分钟把仪表板渲染成网页，并保存为 1404 × 1872 的灰度图片，正好是 reMarkable 2 的屏幕尺寸。</li>
-                    <li><strong>在你的网络中提供。</strong> 家庭网络中的一台小服务器把图片交给平板。它需要一个密钥令牌，并且绝不应该能从互联网访问。</li>
+                    <li><strong>绘制图片。</strong> 家里的一台电脑，例如 Raspberry Pi、NAS、迷你主机或一台旧笔记本，每 15 分钟把仪表板渲染成网页，并保存为 1404 × 1872 的灰度图片，正好是 reMarkable 2 的屏幕尺寸。</li>
+                    <li><strong>在你的网络中提供。</strong> 同一台电脑通过家庭网络把图片交给平板。它需要一个密钥令牌，并且绝不应该能从互联网访问。</li>
                     <li><strong>醒来、下载、睡眠。</strong> 每次睡眠前，平板都会为下一次唤醒设好闹钟。醒来后，它会推迟睡眠直到 Wi-Fi 恢复，下载图片，并替换原有的睡眠图片。</li>
                     <li><strong>只在需要时重绘。</strong> 如果图片有变化，平板会短暂醒来再睡下，让新图片显示出来。平板不会运行任何下载的内容：它只复制一张图片。</li>
                     <li><strong>坐在沙发上就能照看它。</strong> 服务器可以调整平板的唤醒频率，而平板每次醒来后都会把最近的日志发回服务器，因此大多数问题无需把它从墙上取下就能诊断。</li>
                 </ol>
 
+                <h2>安装设置</h2>
+                <ul>
+                    <li><strong>下载并安装：</strong> 在 Debian、Ubuntu 或 Raspberry Pi OS 上，下载最新版本并运行其中的安装程序。它会安装仪表板所需的一切，创建你的设置和访问令牌，启动服务，并显示用于平板的命令。可以放心重复运行：它会保留你的设置。</li>
+                    <li><strong>或者使用 Docker：</strong> 现成的镜像可在 amd64 和 arm64 机器上运行。</li>
+                    <li><strong>按你的需要设置：</strong> 设置你的时区、地点，以及屏幕上要显示哪些部分。预览页面可以在家庭网络中的任意浏览器里显示效果。</li>
+                    <li><strong>安装到平板：</strong> 用 USB 连接 reMarkable 2，用其设置中显示的密码开启 SSH 访问，然后运行显示的命令。之后拔掉线，把它挂到墙上。固件更新会删除仪表板，因此更新后请重新运行该命令。</li>
+                    <li><strong>借助 AI 编程助手：</strong> 把项目和其中面向智能体的安装指南交给它。它会完成安装，只在需要你亲自操作的步骤停下来询问，例如 USB 线、平板密码和你的日历链接。</li>
+                </ul>
+
                 <h2>在引擎盖下</h2>
                 <p>reMarkable Wall Dashboard 用 Python 编写。屏幕的每个部分都是一个带有自己 Jinja 模板的小组件，按照配置文件排布在 12 列网格上。无界面的 Chromium 把页面转换成图片。演示模式会用生成的数据绘制整个仪表板，无需平板或网络，测试也基于它运行。</p>
-                <p>在平板上，一个 systemd 睡眠钩子负责设置唤醒闹钟并启动每次刷新，通过 SSH 安装和卸载。固件更新会删除这个钩子，因此更新后需要重新运行安装程序。平板接通 USB 电源时会保持唤醒，随时可以连接。在早期测试中，每 5 分钟唤醒一次每小时约耗电 0.6%，因此默认的 30 分钟间隔应能用上几周。本项目以 GPL-3.0 许可证开源。</p>
+                <p>在平板上，一个 systemd 睡眠钩子负责设置唤醒闹钟并启动每次刷新，通过 SSH 安装和卸载。平板接通 USB 电源时会保持唤醒，随时可以连接。在早期测试中，每 5 分钟唤醒一次每小时约耗电 0.6%，因此默认的 30 分钟间隔应能用上几周。本项目以 GPL-3.0 许可证开源。</p>
             </div>
         </div>
 

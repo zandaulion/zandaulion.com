@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko-KR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard commit b383cb1 (2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard는 reMarkable 2를 날씨, 일정, 집 안 온도를 보여 주는 무선 벽걸이 디스플레이로 바꿉니다. 태블릿은 30분마다 깨어나 집 네트워크에서 새 이미지를 내려받고 다시 잠듭니다.">
@@ -63,9 +63,10 @@
                     <h1>reMarkable Wall Dashboard</h1>
                     <p class="project-lead">reMarkable 2를 벽에 걸어 두고 날씨, 일정, 집이 얼마나 따뜻한지 보여 주게 하세요.</p>
                     <div class="project-links">
-                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-primary" target="_blank" rel="noopener noreferrer">GitHub에서 보기</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">최신 릴리스 내려받기</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub에서 보기</a>
                     </div>
-                    <p class="availability-note">reMarkable Wall Dashboard는 직접 호스팅합니다. 집 네트워크의 컴퓨터가 이미지를 그리고, 태블릿은 그것을 내려받기만 합니다.</p>
+                    <p class="availability-note">reMarkable Wall Dashboard는 직접 호스팅합니다. Raspberry Pi 같은 집 네트워크의 컴퓨터 한 대가 이미지를 그리고, 태블릿은 그것을 내려받기만 합니다.</p>
                 </div>
                 <img src="../assets/RemarkableWallDashboard/card.jpg" alt="reMarkable 2에 띄운 데모 대시보드와 옆에 확대한 집 온도 카드" class="project-hero-image hero-wide" width="1600" height="900">
             </div>
@@ -93,16 +94,25 @@
 
                 <h2>작동 원리</h2>
                 <ol>
-                    <li><strong>이미지 그리기.</strong> 집에 있는 컴퓨터가 15분마다 대시보드를 웹 페이지로 렌더링해 reMarkable 2 화면 크기인 1404 × 1872 회색조 이미지로 저장합니다.</li>
-                    <li><strong>집 네트워크에서 제공하기.</strong> 집 네트워크의 작은 서버가 태블릿에 이미지를 건넵니다. 비밀 토큰이 필요하며, 인터넷에서 접근할 수 있게 두어서는 안 됩니다.</li>
+                    <li><strong>이미지 그리기.</strong> Raspberry Pi, NAS, 미니 PC, 오래된 노트북 같은 집의 컴퓨터 한 대가 15분마다 대시보드를 웹 페이지로 렌더링해 reMarkable 2 화면 크기인 1404 × 1872 회색조 이미지로 저장합니다.</li>
+                    <li><strong>집 네트워크에서 제공하기.</strong> 같은 컴퓨터가 집 네트워크를 통해 태블릿에 이미지를 건넵니다. 비밀 토큰이 필요하며, 인터넷에서 접근할 수 있게 두어서는 안 됩니다.</li>
                     <li><strong>깨어나고, 가져오고, 잠들기.</strong> 태블릿은 잠들기 전마다 다음에 깨어날 알람을 설정합니다. 깨어나면 Wi-Fi가 돌아올 때까지 절전을 미루고, 이미지를 내려받아 기본 절전 이미지를 교체합니다.</li>
                     <li><strong>필요할 때만 다시 그리기.</strong> 이미지가 바뀌었으면 태블릿이 잠깐 깨어났다가 다시 잠들어 새 이미지가 나타나게 합니다. 태블릿은 내려받은 어떤 것도 실행하지 않고, 이미지를 복사하기만 합니다.</li>
                     <li><strong>소파에서 돌보기.</strong> 서버는 태블릿이 깨어나는 간격을 바꿀 수 있고, 태블릿은 깨어날 때마다 최근 로그를 서버로 보냅니다. 그래서 대부분의 문제는 벽에서 떼지 않고도 진단할 수 있습니다.</li>
                 </ol>
 
+                <h2>설치하기</h2>
+                <ul>
+                    <li><strong>내려받아 설치:</strong> Debian, Ubuntu, Raspberry Pi OS에서 최신 릴리스를 내려받아 설치 프로그램을 실행하세요. 대시보드에 필요한 것을 설치하고, 설정과 접근 토큰을 만들고, 서비스를 시작한 뒤 태블릿용 명령을 보여 줍니다. 설정을 유지하므로 다시 실행해도 안전합니다.</li>
+                    <li><strong>또는 Docker로:</strong> amd64와 arm64 컴퓨터에서 실행되는 이미지가 준비되어 있습니다.</li>
+                    <li><strong>내 것으로 만들기:</strong> 시간대, 장소, 화면에 보여 줄 항목을 설정하세요. 미리 보기 페이지에서 집 네트워크의 어느 브라우저로든 결과를 확인할 수 있습니다.</li>
+                    <li><strong>태블릿에 설치:</strong> reMarkable 2를 USB로 연결하고, 설정에 표시된 비밀번호로 SSH 접근을 켠 다음, 출력된 명령을 실행하세요. 그런 다음 케이블을 빼고 벽에 걸면 됩니다. 펌웨어를 업데이트하면 대시보드가 사라지므로 업데이트 후에는 명령을 다시 실행하세요.</li>
+                    <li><strong>AI 코딩 에이전트와 함께:</strong> 에이전트에게 프로젝트와 에이전트용 설치 안내서를 알려 주세요. 에이전트가 설치를 진행하고, USB 케이블, 태블릿 비밀번호, 캘린더 링크처럼 사용자만 할 수 있는 단계에서는 멈추고 물어봅니다.</li>
+                </ul>
+
                 <h2>후드 아래</h2>
                 <p>reMarkable Wall Dashboard는 Python으로 작성되었습니다. 화면의 각 부분은 자체 Jinja 템플릿을 가진 작은 위젯이며, 설정 파일에 따라 12열 그리드에 배치됩니다. 헤드리스 Chromium이 페이지를 이미지로 바꿉니다. 데모 모드는 태블릿이나 네트워크 없이 생성된 데이터로 대시보드 전체를 그리며, 테스트도 이를 기반으로 실행됩니다.</p>
-                <p>태블릿에서는 systemd 절전 훅이 기상 알람을 설정하고 매번 새로 고침을 시작합니다. 설치와 제거는 SSH로 합니다. 펌웨어를 업데이트하면 훅이 사라지므로 업데이트 후에는 설치 프로그램을 다시 실행해야 합니다. USB 전원이 연결되어 있는 동안에는 잠들지 않아 언제든 접속할 수 있습니다. 초기 테스트에서 5분마다 깨어나면 시간당 배터리를 약 0.6% 썼으므로, 기본값인 30분 간격이라면 몇 주는 갈 것입니다. 이 프로젝트는 GPL-3.0 라이선스의 오픈 소스입니다.</p>
+                <p>태블릿에서는 systemd 절전 훅이 기상 알람을 설정하고 매번 새로 고침을 시작합니다. 설치와 제거는 SSH로 합니다. USB 전원이 연결되어 있는 동안에는 잠들지 않아 언제든 접속할 수 있습니다. 초기 테스트에서 5분마다 깨어나면 시간당 배터리를 약 0.6% 썼으므로, 기본값인 30분 간격이라면 몇 주는 갈 것입니다. 이 프로젝트는 GPL-3.0 라이선스의 오픈 소스입니다.</p>
             </div>
         </div>
 

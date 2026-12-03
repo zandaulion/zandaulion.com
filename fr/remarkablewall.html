@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr-FR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard commit b383cb1 (2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard transforme une reMarkable 2 en écran mural sans fil pour la météo, votre agenda et les températures de la maison. La tablette se réveille toutes les 30 minutes, télécharge une nouvelle image depuis votre réseau domestique et se rendort.">
@@ -63,9 +63,10 @@
                     <h1>reMarkable Wall Dashboard</h1>
                     <p class="project-lead">Accrochez une reMarkable 2 au mur et laissez-la afficher la météo, votre agenda et la température chez vous.</p>
                     <div class="project-links">
-                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Télécharger la dernière version</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
                     </div>
-                    <p class="availability-note">reMarkable Wall Dashboard est auto-hébergé : un ordinateur de votre réseau domestique dessine l’image, et la tablette se contente de la télécharger.</p>
+                    <p class="availability-note">reMarkable Wall Dashboard est auto-hébergé : un seul ordinateur de votre réseau domestique, par exemple un Raspberry Pi, dessine l’image, et la tablette se contente de la télécharger.</p>
                 </div>
                 <img src="../assets/RemarkableWallDashboard/card.jpg" alt="Le tableau de bord de démonstration sur une reMarkable 2, avec la carte de température de la maison agrandie à côté" class="project-hero-image hero-wide" width="1600" height="900">
             </div>
@@ -93,16 +94,25 @@
 
                 <h2>Comment ça marche</h2>
                 <ol>
-                    <li><strong>Dessiner l’image.</strong> Un ordinateur à la maison génère le tableau de bord sous forme de page web toutes les 15 minutes et l’enregistre en image en niveaux de gris de 1404 × 1872, la taille de l’écran de la reMarkable 2.</li>
-                    <li><strong>La servir sur votre réseau.</strong> Un petit serveur de votre réseau domestique transmet l’image à la tablette. Il exige un jeton secret et ne doit jamais être accessible depuis internet.</li>
+                    <li><strong>Dessiner l’image.</strong> Un seul ordinateur à la maison, par exemple un Raspberry Pi, un NAS, un mini PC ou un vieil ordinateur portable, génère le tableau de bord sous forme de page web toutes les 15 minutes et l’enregistre en image en niveaux de gris de 1404 × 1872, la taille de l’écran de la reMarkable 2.</li>
+                    <li><strong>La servir sur votre réseau.</strong> Le même ordinateur transmet l’image à la tablette via votre réseau domestique. Il exige un jeton secret et ne doit jamais être accessible depuis internet.</li>
                     <li><strong>Réveil, téléchargement, veille.</strong> Avant chaque mise en veille, la tablette programme une alarme pour son prochain réveil. À son réveil, elle retarde la veille jusqu’au retour du Wi-Fi, télécharge l’image et remplace son image de veille d’origine.</li>
                     <li><strong>Redessiner seulement si nécessaire.</strong> Si l’image a changé, la tablette se réveille brièvement puis se rendort pour que la nouvelle image s’affiche. La tablette n’exécute rien de ce qu’elle télécharge : elle copie seulement une image.</li>
                     <li><strong>S’en occuper depuis le canapé.</strong> Le serveur peut modifier la fréquence des réveils, et la tablette renvoie ses dernières lignes de journal après chaque réveil : la plupart des problèmes se diagnostiquent sans la décrocher du mur.</li>
                 </ol>
 
+                <h2>Installation</h2>
+                <ul>
+                    <li><strong>Télécharger et installer :</strong> Sous Debian, Ubuntu ou Raspberry Pi OS, téléchargez la dernière version et lancez son installateur. Il installe ce dont le tableau de bord a besoin, crée vos réglages et le jeton d’accès, démarre le service et affiche la commande pour la tablette. Vous pouvez le relancer sans risque : il conserve vos réglages.</li>
+                    <li><strong>Ou utiliser Docker :</strong> Une image prête à l’emploi fonctionne sur les machines amd64 et arm64.</li>
+                    <li><strong>Le personnaliser :</strong> Choisissez votre fuseau horaire, vos lieux et les parties de l’écran à afficher. Une page d’aperçu montre le résultat dans n’importe quel navigateur de votre réseau domestique.</li>
+                    <li><strong>Installer sur la tablette :</strong> Branchez la reMarkable 2 en USB, activez l’accès SSH avec le mot de passe indiqué dans ses réglages et lancez la commande affichée. Puis débranchez-la et accrochez-la. Les mises à jour du firmware suppriment le tableau de bord : relancez la commande après une mise à jour.</li>
+                    <li><strong>Avec un agent de programmation IA :</strong> Indiquez-lui le projet et son guide d’installation pour agents. Il s’occupe de l’installation et s’arrête pour vous demander les étapes que vous seul pouvez faire, comme le câble USB, le mot de passe de la tablette et le lien de votre agenda.</li>
+                </ul>
+
                 <h2>Sous le capot</h2>
                 <p>reMarkable Wall Dashboard est écrit en Python. Chaque partie de l’écran est un petit widget avec son propre modèle Jinja, placé sur une grille de 12 colonnes à partir d’un fichier de configuration. Chromium sans interface transforme la page en image. Un mode démo dessine tout le tableau de bord à partir de données générées, sans tablette ni réseau, et les tests s’appuient dessus.</p>
-                <p>Sur la tablette, un hook de veille systemd programme l’alarme de réveil et lance chaque actualisation ; il s’installe et se désinstalle par SSH. Les mises à jour du firmware suppriment ce hook : il faut donc relancer l’installation après une mise à jour. Tant que la tablette est alimentée en USB, elle reste éveillée et donc toujours joignable. Lors des premiers tests, un réveil toutes les 5 minutes consommait environ 0,6 % de batterie par heure ; l’intervalle par défaut de 30 minutes devrait donc tenir plusieurs semaines. Le projet est open source sous licence GPL-3.0.</p>
+                <p>Sur la tablette, un hook de veille systemd programme l’alarme de réveil et lance chaque actualisation ; il s’installe et se désinstalle par SSH. Tant que la tablette est alimentée en USB, elle reste éveillée et donc toujours joignable. Lors des premiers tests, un réveil toutes les 5 minutes consommait environ 0,6 % de batterie par heure ; l’intervalle par défaut de 30 minutes devrait donc tenir plusieurs semaines. Le projet est open source sous licence GPL-3.0.</p>
             </div>
         </div>
 

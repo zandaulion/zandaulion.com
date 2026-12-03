@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-JP" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard commit b383cb1 (2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard は、reMarkable 2 を天気・予定・家の室温を表示するコードレスの壁掛けディスプレイにします。タブレットは 30 分ごとに目を覚まし、自宅のネットワークから新しい画像をダウンロードして、また眠りにつきます。">
@@ -63,9 +63,10 @@
                     <h1>reMarkable Wall Dashboard</h1>
                     <p class="project-lead">reMarkable 2 を壁に掛けて、天気や予定、家の暖かさを表示させましょう。</p>
                     <div class="project-links">
-                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-primary" target="_blank" rel="noopener noreferrer">GitHubで見る</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">最新リリースをダウンロード</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHubで見る</a>
                     </div>
-                    <p class="availability-note">reMarkable Wall Dashboard はセルフホスト型です。自宅ネットワークのコンピューターが画像を描き、タブレットはそれをダウンロードするだけです。</p>
+                    <p class="availability-note">reMarkable Wall Dashboard はセルフホスト型です。Raspberry Pi などの自宅ネットワーク上のコンピューター 1 台が画像を描き、タブレットはそれをダウンロードするだけです。</p>
                 </div>
                 <img src="../assets/RemarkableWallDashboard/card.jpg" alt="reMarkable 2 に表示したデモのダッシュボードと、その横に拡大した室温カード" class="project-hero-image hero-wide" width="1600" height="900">
             </div>
@@ -93,16 +94,25 @@
 
                 <h2>仕組み</h2>
                 <ol>
-                    <li><strong>画像を描く。</strong> 家のコンピューターが 15 分ごとにダッシュボードをウェブページとして描画し、reMarkable 2 の画面サイズである 1404 × 1872 のグレースケール画像として保存します。</li>
-                    <li><strong>自宅のネットワークで配信する。</strong> 自宅ネットワーク上の小さなサーバーがタブレットに画像を渡します。秘密のトークンが必要で、インターネットから到達できる状態にしてはいけません。</li>
+                    <li><strong>画像を描く。</strong> Raspberry Pi、NAS、ミニ PC、古いノートパソコンなど、家のコンピューター 1 台が 15 分ごとにダッシュボードをウェブページとして描画し、reMarkable 2 の画面サイズである 1404 × 1872 のグレースケール画像として保存します。</li>
+                    <li><strong>自宅のネットワークで配信する。</strong> 同じコンピューターが自宅ネットワーク経由でタブレットに画像を渡します。秘密のトークンが必要で、インターネットから到達できる状態にしてはいけません。</li>
                     <li><strong>起きて、取ってきて、眠る。</strong> タブレットは眠る前に毎回、次に起きる時刻のアラームを設定します。起きたら Wi-Fi が戻るまでスリープを止め、画像をダウンロードして標準のスリープ画像と置き換えます。</li>
                     <li><strong>必要なときだけ描き直す。</strong> 画像が変わっていれば、タブレットは一瞬起きて再び眠り、新しい画像を表示させます。タブレットはダウンロードしたものを何も実行せず、画像をコピーするだけです。</li>
                     <li><strong>ソファから見守る。</strong> サーバーはタブレットの起きる間隔を変えられ、タブレットは起きるたびに最近のログを送り返します。そのため、ほとんどの問題は壁から外さずに診断できます。</li>
                 </ol>
 
+                <h2>セットアップ</h2>
+                <ul>
+                    <li><strong>ダウンロードしてインストール：</strong> Debian、Ubuntu、Raspberry Pi OS では、最新リリースをダウンロードしてインストーラーを実行します。ダッシュボードに必要なものを入れ、設定とアクセストークンを作成し、サービスを起動して、タブレット用のコマンドを表示します。設定は保持されるので、何度実行しても安全です。</li>
+                    <li><strong>または Docker で：</strong> amd64 と arm64 のマシンで動く既製のイメージがあります。</li>
+                    <li><strong>自分用に設定する：</strong> タイムゾーン、表示する場所、画面に出す項目を設定します。プレビューページで、自宅ネットワーク内のどのブラウザーからでも結果を確認できます。</li>
+                    <li><strong>タブレットにインストール：</strong> reMarkable 2 を USB で接続し、設定画面に表示されるパスワードで SSH アクセスを有効にして、表示されたコマンドを実行します。あとはケーブルを外して壁に掛けるだけです。ファームウェアを更新するとダッシュボードが消えるので、更新後はコマンドを再実行してください。</li>
+                    <li><strong>AI コーディングエージェントを使う：</strong> エージェントにプロジェクトとエージェント向けのセットアップガイドを渡します。セットアップはエージェントが行い、USB ケーブル、タブレットのパスワード、カレンダーのリンクなど、あなたにしかできない手順のときだけ止まって確認します。</li>
+                </ul>
+
                 <h2>ボンネットの下で</h2>
                 <p>reMarkable Wall Dashboard は Python で書かれています。画面の各部分は独自の Jinja テンプレートを持つ小さなウィジェットで、設定ファイルに従って 12 列のグリッドに配置されます。ヘッドレスの Chromium がページを画像に変換します。デモモードでは、タブレットもネットワークもなしに、生成したデータでダッシュボード全体を描き、テストもこれで実行します。</p>
-                <p>タブレットでは、systemd のスリープフックが起床アラームを設定し、更新を開始します。インストールと削除は SSH で行います。ファームウェアを更新するとフックが消えるので、更新後はインストーラーを再実行する必要があります。USB 給電中は眠らないため、いつでも接続できます。初期のテストでは 5 分ごとの起床で 1 時間あたり約 0.6% の電池を消費したので、標準の 30 分間隔なら数週間もつはずです。プロジェクトは GPL-3.0 ライセンスのオープンソースです。</p>
+                <p>タブレットでは、systemd のスリープフックが起床アラームを設定し、更新を開始します。インストールと削除は SSH で行います。USB 給電中は眠らないため、いつでも接続できます。初期のテストでは 5 分ごとの起床で 1 時間あたり約 0.6% の電池を消費したので、標準の 30 分間隔なら数週間もつはずです。プロジェクトは GPL-3.0 ライセンスのオープンソースです。</p>
             </div>
         </div>
 
