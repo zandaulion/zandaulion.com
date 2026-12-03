@@ -32,6 +32,7 @@
       "assets/Sankey/feature_graphic.jpg",
       "assets/Miscare/hero.jpg",
       "assets/OpenBankingHub/card.jpg",
+      "assets/RemarkableWallDashboard/card.jpg",
       "assets/GravityWarp/workshop-hero.png",
       "assets/omaha/feature-graphic.png",
       "assets/Spendosaurus/feature_graphic.jpg",
@@ -638,6 +639,41 @@
           "height": 720,
           "bytes": 53778,
           "sha256": "99cfc2e12957a76782aae6872c0d4f665a07b198c207264e60e2bd5c70b011b4"
+        }
+      ]
+    },
+    "assets/RemarkableWallDashboard/card.jpg": {
+      "sha256": "da59b13bfd83f992be6bdc512d12d901ec0c25d738bd0883a8c26c973a66b030",
+      "width": 1600,
+      "height": 900,
+      "variants": [
+        {
+          "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 5910,
+          "sha256": "c7f25fc23795199e5dc9afb4c97b5c03e3f5842947dd9f5e03e83f4d248f2967"
+        },
+        {
+          "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 15750,
+          "sha256": "a27db9f381960deca416a5f52e52fdd3b1ff6ba506380482a9e917637fa37283"
+        },
+        {
+          "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 26640,
+          "sha256": "84072b51bfa5bedf3ab0067b41431adbb4263ef71e5a2e755ec4e8c0f93b2567"
+        },
+        {
+          "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 37630,
+          "sha256": "f244acb34dffc03c2e0bffa8e66f302d4c694309361cca4f437cfd5e5a698ba7"
         }
       ]
     },
