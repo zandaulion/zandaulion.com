@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de-DE" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard commit b383cb1 (2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard macht aus einem reMarkable 2 ein kabelloses Wanddisplay für Wetter, Termine und Raumtemperaturen. Das Tablet wacht alle 30 Minuten auf, lädt ein neues Bild aus dem Heimnetz und schläft wieder ein.">
@@ -63,9 +63,10 @@
                     <h1>reMarkable Wall Dashboard</h1>
                     <p class="project-lead">Häng ein reMarkable 2 an die Wand und lass es dir das Wetter, deine Termine und die Temperatur zu Hause zeigen.</p>
                     <div class="project-links">
-                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Auf GitHub ansehen</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Neueste Version herunterladen</a>
+                        <a href="https://github.com/zandaulion/remarkable-wall-dashboard" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Auf GitHub ansehen</a>
                     </div>
-                    <p class="availability-note">reMarkable Wall Dashboard ist selbst gehostet: Ein Rechner in deinem Heimnetz zeichnet das Bild, das Tablet lädt es nur herunter.</p>
+                    <p class="availability-note">reMarkable Wall Dashboard ist selbst gehostet: Ein einziger Rechner in deinem Heimnetz, etwa ein Raspberry Pi, zeichnet das Bild, das Tablet lädt es nur herunter.</p>
                 </div>
                 <img src="../assets/RemarkableWallDashboard/card.jpg" alt="Das Demo-Dashboard auf einem reMarkable 2, daneben die Karte mit der Temperatur zu Hause vergrößert" class="project-hero-image hero-wide" width="1600" height="900">
             </div>
@@ -93,16 +94,25 @@
 
                 <h2>Wie es funktioniert</h2>
                 <ol>
-                    <li><strong>Bild zeichnen.</strong> Ein Rechner zu Hause rendert das Dashboard alle 15 Minuten als Webseite und speichert es als Graustufenbild mit 1404 × 1872 Pixeln, der Bildschirmgröße des reMarkable 2.</li>
-                    <li><strong>Im eigenen Netz bereitstellen.</strong> Ein kleiner Server in deinem Heimnetz gibt das Bild an das Tablet aus. Er verlangt ein geheimes Token und darf nie aus dem Internet erreichbar sein.</li>
+                    <li><strong>Bild zeichnen.</strong> Ein einziger Rechner zu Hause, etwa ein Raspberry Pi, ein NAS, ein Mini-PC oder ein alter Laptop, rendert das Dashboard alle 15 Minuten als Webseite und speichert es als Graustufenbild mit 1404 × 1872 Pixeln, der Bildschirmgröße des reMarkable 2.</li>
+                    <li><strong>Im eigenen Netz bereitstellen.</strong> Derselbe Rechner gibt das Bild über dein Heimnetz an das Tablet aus. Er verlangt ein geheimes Token und darf nie aus dem Internet erreichbar sein.</li>
                     <li><strong>Aufwachen, abholen, schlafen.</strong> Vor jedem Einschlafen stellt das Tablet einen Wecker für das nächste Aufwachen. Danach hält es den Schlaf zurück, bis das WLAN wieder da ist, lädt das Bild und ersetzt damit sein Standard-Ruhebild.</li>
                     <li><strong>Nur bei Bedarf neu zeichnen.</strong> Hat sich das Bild geändert, wacht das Tablet kurz auf und schläft wieder ein, damit das neue Bild erscheint. Das Tablet führt nichts aus, was es herunterlädt: Es kopiert nur ein Bild.</li>
                     <li><strong>Vom Sofa aus betreuen.</strong> Der Server kann festlegen, wie oft das Tablet aufwacht, und das Tablet schickt nach jedem Aufwachen seine letzten Protokollzeilen zurück. So lassen sich die meisten Probleme klären, ohne es von der Wand zu nehmen.</li>
                 </ol>
 
+                <h2>Einrichtung</h2>
+                <ul>
+                    <li><strong>Herunterladen und installieren:</strong> Lade unter Debian, Ubuntu oder Raspberry Pi OS die neueste Version herunter und starte den Installer. Er installiert, was das Dashboard braucht, legt deine Einstellungen und das Zugriffstoken an, startet den Dienst und gibt den Befehl für das Tablet aus. Du kannst ihn gefahrlos erneut ausführen: Deine Einstellungen bleiben erhalten.</li>
+                    <li><strong>Oder mit Docker:</strong> Ein fertiges Image läuft auf amd64- und arm64-Rechnern.</li>
+                    <li><strong>Anpassen:</strong> Lege deine Zeitzone, deine Orte und die angezeigten Bereiche des Bildschirms fest. Eine Vorschauseite zeigt das Ergebnis in jedem Browser in deinem Heimnetz.</li>
+                    <li><strong>Auf dem Tablet installieren:</strong> Verbinde das reMarkable 2 per USB, schalte den SSH-Zugang mit dem Passwort aus seinen Einstellungen frei und führe den ausgegebenen Befehl aus. Zieh es dann ab und häng es auf. Firmware-Updates entfernen das Dashboard, führe den Befehl nach einem Update also erneut aus.</li>
+                    <li><strong>Mit einem KI-Coding-Agenten:</strong> Verweise ihn auf das Projekt und seine Einrichtungsanleitung für Agenten. Er übernimmt die Einrichtung und fragt dich nur nach den Schritten, die du selbst erledigen musst, etwa das USB-Kabel, das Passwort des Tablets und deinen Kalenderlink.</li>
+                </ul>
+
                 <h2>Unter der Haube</h2>
                 <p>reMarkable Wall Dashboard ist in Python geschrieben. Jeder Bereich des Bildschirms ist ein kleines Widget mit eigener Jinja-Vorlage, angeordnet auf einem 12-Spalten-Raster aus einer Konfigurationsdatei. Ein Headless-Chromium macht aus der Seite ein Bild. Ein Demo-Modus zeichnet das ganze Dashboard aus generierten Daten, ohne Tablet oder Netzwerk, und die Tests laufen damit.</p>
-                <p>Auf dem Tablet stellt ein systemd-Sleep-Hook den Weckalarm und startet jede Aktualisierung; installiert und entfernt wird er über SSH. Firmware-Updates entfernen den Hook, daher muss der Installer nach einem Update erneut laufen. Solange das Tablet über USB mit Strom versorgt wird, bleibt es wach und ist immer erreichbar. In ersten Tests kostete ein Aufwachen alle 5 Minuten etwa 0,6 % Akku pro Stunde, die standardmäßigen 30 Minuten sollten also mehrere Wochen reichen. Das Projekt ist Open Source unter der GPL-3.0-Lizenz.</p>
+                <p>Auf dem Tablet stellt ein systemd-Sleep-Hook den Weckalarm und startet jede Aktualisierung; installiert und entfernt wird er über SSH. Solange das Tablet über USB mit Strom versorgt wird, bleibt es wach und ist immer erreichbar. In ersten Tests kostete ein Aufwachen alle 5 Minuten etwa 0,6 % Akku pro Stunde, die standardmäßigen 30 Minuten sollten also mehrere Wochen reichen. Das Projekt ist Open Source unter der GPL-3.0-Lizenz.</p>
             </div>
         </div>
 
