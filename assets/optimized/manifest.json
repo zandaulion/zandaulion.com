@@ -33,6 +33,7 @@
       "assets/Miscare/hero.jpg",
       "assets/OpenBankingHub/card.jpg",
       "assets/RemarkableWallDashboard/card.jpg",
+      "assets/Pandar/card.jpg",
       "assets/GravityWarp/workshop-hero.png",
       "assets/omaha/feature-graphic.png",
       "assets/Spendosaurus/feature_graphic.jpg",
@@ -674,6 +675,41 @@
           "height": 720,
           "bytes": 40066,
           "sha256": "ebb017a99d6fb651fea822bdc07e1c5c6768b0c612499d8e4d90cd65d731e67d"
+        }
+      ]
+    },
+    "assets/Pandar/card.jpg": {
+      "sha256": "ea9972af5870f87ab294c82fc9d38e4e2f012201b36ff983e19753372bce77d4",
+      "width": 1600,
+      "height": 900,
+      "variants": [
+        {
+          "path": "assets/optimized/pandar-card-e3c954ed-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 7702,
+          "sha256": "1d2d2d7eb003dabcac73b9bf56d1e72ee2e222c15d2268bbd801cda7a87ae1b1"
+        },
+        {
+          "path": "assets/optimized/pandar-card-e3c954ed-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 22602,
+          "sha256": "8ac8ceb9d60626583680d45bc4d4d9e50709d72d6e6dbb054faf545372694e85"
+        },
+        {
+          "path": "assets/optimized/pandar-card-e3c954ed-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 43342,
+          "sha256": "ceb306feb89587ab8bb86d34fecb63096cf4a1d944615c34e72c436a25fb34fe"
+        },
+        {
+          "path": "assets/optimized/pandar-card-e3c954ed-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 64294,
+          "sha256": "ac0bce8bcf17f0804abf61a384eede3a6cf853d4df62ce562f5519987a4220c5"
         }
       ]
     },
