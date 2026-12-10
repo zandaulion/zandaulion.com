@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US" data-theme="light">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar keeps watch over eMAG.ro prices on your own server: hourly category scans, price history, and auto-buy that alerts you, fills your cart, or prepares the order for one tap on your phone.">
@@ -80,30 +80,31 @@
                 <h2>Gallery</h2>
                 <p>All screenshots show made-up products and prices from the app&rsquo;s built-in demo.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="assets/Pandar/laptop-dark-explore.jpg" alt="Explore on a laptop in the dark theme: watched products with their prices, earlier lows and checks" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="assets/Pandar/laptop-light-autobuy.jpg" alt="Auto-buy on a laptop: armed products, a product already in the cart, a wishlist item and the switch to pause all buying" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="assets/Pandar/laptop-dark-explore.jpg" alt="Explore on a laptop in the dark theme: watched products with their prices and earlier lows, and History, Auto-buy and Hide on each card" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="assets/Pandar/laptop-light-autobuy.jpg" alt="Auto-buy on a laptop: products bought during a sale or every hour, one already in the cart, two Wishlist items and the switch to pause all buying" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="assets/Pandar/laptop-light-history.jpg" alt="A product&rsquo;s price history: a month of readings as a chart and a table, with the lowest price observed" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="assets/Pandar/phone-light-explore.jpg" alt="Explore on a phone in the light theme, with search and filters" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="assets/Pandar/phone-dark-autobuy.jpg" alt="Auto-buy on a phone in the dark theme: an armed product, its price limit and how far the price is above it" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="assets/Pandar/phone-dark-autobuy.jpg" alt="Auto-buy on a phone in the dark theme: a product bought during a sale, its price limit and how far the price is above it" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>Features</h2>
                 <ul>
                     <li><strong>Category watches:</strong> Paste a filtered eMAG category link and a budget. Every hour Pândar reads the listing pages, checks the product pages that changed, and alerts you once for each price drop, with rules for seller, stock and product details.</li>
                     <li><strong>Auto-buy:</strong> For a product you name, choose what happens at your price: an urgent alert, the product added to your eMAG cart, or the cart and checkout checked and the order prepared, so that one tap on your phone places it.</li>
-                    <li><strong>Wishlist:</strong> Products that are not armed are checked every six hours, so you know the real price before a sale. Arm all turns the whole list on when the sale starts.</li>
+                    <li><strong>One status per product:</strong> Buy during a sale, checked about every 30 seconds; Buy every 1 to 12 hours, which still adds to your cart at your price; Wishlist, checked every six hours and alert only, so you know the real price before a sale; or Paused. Buy all switches the whole list on when a sale starts.</li>
                     <li><strong>Resealed offers:</strong> eMAG&rsquo;s resealed offers are read from the product page and alerted with their own price limit.</li>
-                    <li><strong>Price history:</strong> Every reading of every product and seller is kept, so a &ldquo;discount&rdquo; can be checked against what the product cost last week.</li>
-                    <li><strong>Phone and laptop:</strong> Explore, Shortlist, Categories, Auto-buy and Health, laid out for phones, tablets and laptops, in a light and a dark theme.</li>
+                    <li><strong>Price history:</strong> Every reading of every product and seller is kept, so a &ldquo;discount&rdquo; can be checked against what the product cost last week. A Wishlist product without a price limit alerts you when its price falls below every earlier reading.</li>
+                    <li><strong>Explore your way:</strong> Hide products that do not interest you, add a product to Auto-buy straight from its card, and show only what is already in Auto-buy.</li>
+                    <li><strong>Phone and laptop:</strong> Explore, Categories, Auto-buy and Health, laid out for phones, tablets and laptops, in a light and a dark theme.</li>
                 </ul>
 
                 <h2>How buying stays safe</h2>
                 <p>Buying on someone&rsquo;s behalf has to fail safely, so Pândar is careful by design:</p>
                 <ul>
                     <li><strong>No CAPTCHA solving:</strong> A challenge pauses every request and sends you a link to the private browser page, where you solve it yourself.</li>
-                    <li><strong>Human pace:</strong> One browser, one request at a time: an armed product about every 30 seconds, category pages once an hour.</li>
+                    <li><strong>Human pace:</strong> One browser, one request at a time: a product set to Buy during a sale about every 30 seconds, category pages once an hour.</li>
                     <li><strong>Checked again before every click:</strong> The price, seller, stock and condition are checked again on the product page before anything is added, and the cart and checkout before every order.</li>
                     <li><strong>Limits:</strong> A product is added to the cart at most once each time it is armed, there is a daily cart limit, and a switch pauses all buying.</li>
                     <li><strong>Your tap places the order:</strong> In confirm mode, the order is placed only after you tap, on a page that only your own devices can reach, and only if the total has not changed. Buying stays off until you turn it on.</li>

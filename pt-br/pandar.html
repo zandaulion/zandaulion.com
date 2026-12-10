@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar vigia os preços do eMAG.ro no seu próprio servidor: varredura de categorias a cada hora, histórico de preços e compra automática que avisa você, enche seu carrinho ou prepara o pedido para um único toque no celular.">
@@ -80,30 +80,31 @@
                 <h2>Galeria</h2>
                 <p>Todas as capturas de tela mostram produtos e preços inventados da demonstração embutida no app.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Explorar em um notebook no tema escuro: produtos vigiados com seus preços, mínimas anteriores e verificações" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Compra automática em um notebook: produtos armados, um produto já no carrinho, um item da lista de desejos e o botão que pausa todas as compras" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Explorar em um notebook no tema escuro: produtos vigiados com seus preços e mínimas anteriores, e Histórico, Compra automática e Ocultar em cada cartão" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Compra automática em um notebook: produtos comprados durante uma promoção ou a cada hora, um já no carrinho, dois itens da lista de desejos e o botão que pausa todas as compras" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="O histórico de preços de um produto: um mês de leituras em gráfico e tabela, com o menor preço observado" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="Explorar em um celular no tema claro, com busca e filtros" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Compra automática em um celular no tema escuro: um produto armado, seu preço-limite e quanto o preço está acima dele" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Compra automática em um celular no tema escuro: um produto comprado durante uma promoção, seu preço-limite e quanto o preço está acima dele" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>Recursos</h2>
                 <ul>
                     <li><strong>Categorias vigiadas:</strong> Cole o link de uma categoria filtrada do eMAG e um orçamento. A cada hora, o Pândar lê as páginas da listagem, confere as páginas de produto que mudaram e avisa uma única vez a cada queda de preço, com regras de vendedor, estoque e detalhes do produto.</li>
                     <li><strong>Compra automática:</strong> Para um produto que você escolher, defina o que acontece no seu preço: um alerta urgente, o produto adicionado ao seu carrinho do eMAG, ou o carrinho e o checkout conferidos e o pedido preparado, para que um toque no celular o finalize.</li>
-                    <li><strong>Lista de desejos:</strong> Produtos não armados são conferidos a cada seis horas, para você saber o preço real antes de uma promoção. “Armar todos” liga a lista inteira quando a promoção começa.</li>
+                    <li><strong>Um status por produto:</strong> Comprar na promoção, conferido a cada 30 segundos, mais ou menos; Comprar a cada 1 a 12 horas, que ainda coloca no carrinho no seu preço; Lista de desejos, conferida a cada seis horas e só com alerta, para você saber o preço real antes de uma promoção; ou Pausado. “Comprar todos” liga a lista inteira quando a promoção começa.</li>
                     <li><strong>Ofertas recondicionadas:</strong> As ofertas “resigilate” (reembaladas) do eMAG são lidas na página do produto e avisadas com o próprio preço-limite.</li>
-                    <li><strong>Histórico de preços:</strong> Cada leitura de cada produto e vendedor é guardada, para comparar um “desconto” com o preço da semana passada.</li>
-                    <li><strong>Celular e notebook:</strong> Explorar, Pré-seleção, Categorias, Compra automática e Status, com layouts para celulares, tablets e notebooks, nos temas claro e escuro.</li>
+                    <li><strong>Histórico de preços:</strong> Cada leitura de cada produto e vendedor é guardada, para comparar um “desconto” com o preço da semana passada. Um produto da lista de desejos sem preço-limite avisa você quando o preço cai abaixo de todas as leituras anteriores.</li>
+                    <li><strong>Explore do seu jeito:</strong> Oculte produtos que não interessam, adicione um produto à compra automática direto do cartão dele e mostre só o que já está na compra automática.</li>
+                    <li><strong>Celular e notebook:</strong> Explorar, Categorias, Compra automática e Status, com layouts para celulares, tablets e notebooks, nos temas claro e escuro.</li>
                 </ul>
 
                 <h2>Como as compras continuam seguras</h2>
                 <p>Comprar em nome de alguém precisa falhar com segurança, então o Pândar é cuidadoso por design:</p>
                 <ul>
                     <li><strong>Nada de resolver CAPTCHA:</strong> Uma verificação pausa todas as solicitações e envia a você um link para a página privada do navegador, onde você mesmo a resolve.</li>
-                    <li><strong>Ritmo humano:</strong> Um navegador, uma solicitação por vez: um produto armado a cada 30 segundos, mais ou menos, e as páginas de categoria uma vez por hora.</li>
+                    <li><strong>Ritmo humano:</strong> Um navegador, uma solicitação por vez: um produto em “Comprar na promoção” a cada 30 segundos, mais ou menos, e as páginas de categoria uma vez por hora.</li>
                     <li><strong>Conferido de novo antes de cada clique:</strong> Preço, vendedor, estoque e condição são conferidos de novo na página do produto antes de qualquer adição, e o carrinho e o checkout antes de cada pedido.</li>
                     <li><strong>Limites:</strong> Um produto é adicionado ao carrinho no máximo uma vez a cada vez que é armado, há um limite diário de carrinho e um botão que pausa todas as compras.</li>
                     <li><strong>Seu toque faz o pedido:</strong> No modo de confirmação, o pedido só é feito depois do seu toque, em uma página que só seus dispositivos alcançam, e só se o total não mudou. As compras ficam desligadas até você ligá-las.</li>

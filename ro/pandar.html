@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ro" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar urmărește prețurile de pe eMAG.ro pe propriul tău server: scanări orare ale categoriilor, istoric de prețuri și cumpărare automată care te anunță, îți pune produsul în coș sau pregătește comanda pentru o singură atingere pe telefon.">
@@ -80,30 +80,31 @@
                 <h2>Galerie</h2>
                 <p>Toate capturile de ecran arată produse și prețuri inventate, din demo-ul inclus în aplicație.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Explorare pe un laptop, în tema întunecată: produsele urmărite, cu prețurile, minimele anterioare și verificările lor" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Cumpărare automată pe un laptop: produse armate, un produs deja în coș, un produs din lista de dorințe și butonul care oprește toate cumpărăturile" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Explorare pe un laptop, în tema întunecată: produsele urmărite, cu prețurile și minimele anterioare, și butoanele Istoric, Cumpărare automată și Ascunde pe fiecare card" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Cumpărare automată pe un laptop: produse cumpărate în campanie sau la fiecare oră, unul deja în coș, două produse din lista de dorințe și butonul care oprește toate cumpărăturile" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="Istoricul de prețuri al unui produs: o lună de citiri, ca grafic și ca tabel, cu cel mai mic preț observat" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="Explorare pe un telefon, în tema luminoasă, cu căutare și filtre" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Cumpărare automată pe un telefon, în tema întunecată: un produs armat, limita lui de preț și cu cât e prețul peste ea" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Cumpărare automată pe un telefon, în tema întunecată: un produs cumpărat în campanie, limita lui de preț și cu cât e prețul peste ea" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>Funcționalități</h2>
                 <ul>
                     <li><strong>Categorii urmărite:</strong> Lipește linkul unei categorii eMAG filtrate și un buget. În fiecare oră, Pândar citește paginile de listare, verifică paginile de produs care s-au schimbat și te anunță o singură dată la fiecare scădere de preț, cu reguli pentru vânzător, stoc și detaliile produsului.</li>
                     <li><strong>Cumpărare automată:</strong> Pentru un produs ales de tine, decizi ce se întâmplă la prețul tău: o alertă urgentă, produsul adăugat în coșul tău eMAG sau coșul și finalizarea comenzii verificate și comanda pregătită, astfel încât o singură atingere pe telefon s-o plaseze.</li>
-                    <li><strong>Listă de dorințe:</strong> Produsele nearmate sunt verificate la fiecare șase ore, ca să știi prețul real înainte de o campanie. „Armează tot” pornește toată lista când începe campania.</li>
+                    <li><strong>O singură stare pentru fiecare produs:</strong> Cumpără în campanie, verificat cam la 30 de secunde; Cumpără la fiecare 1–12 ore, care tot îl pune în coș la prețul tău; Listă de dorințe, verificat la șase ore și doar cu alertă, ca să știi prețul real înainte de o campanie; sau Pauză. „Cumpără tot” pornește toată lista când începe campania.</li>
                     <li><strong>Oferte resigilate:</strong> Ofertele resigilate de pe eMAG sunt citite de pe pagina produsului și anunțate cu propria lor limită de preț.</li>
-                    <li><strong>Istoric de prețuri:</strong> Fiecare citire a fiecărui produs și vânzător este păstrată, ca o „reducere” să poată fi comparată cu cât a costat produsul săptămâna trecută.</li>
-                    <li><strong>Telefon și laptop:</strong> Explorare, Selecție, Categorii, Cumpărare automată și Stare, așezate pentru telefoane, tablete și laptopuri, în temă luminoasă și întunecată.</li>
+                    <li><strong>Istoric de prețuri:</strong> Fiecare citire a fiecărui produs și vânzător este păstrată, ca o „reducere” să poată fi comparată cu cât a costat produsul săptămâna trecută. Un produs din lista de dorințe fără limită de preț te anunță când prețul scade sub toate citirile anterioare.</li>
+                    <li><strong>Explorează în felul tău:</strong> Ascunde produsele care nu te interesează, adaugă un produs la cumpărarea automată direct de pe cardul lui și afișează doar ce e deja în cumpărarea automată.</li>
+                    <li><strong>Telefon și laptop:</strong> Explorare, Categorii, Cumpărare automată și Stare, așezate pentru telefoane, tablete și laptopuri, în temă luminoasă și întunecată.</li>
                 </ul>
 
                 <h2>Cum rămân cumpărăturile sigure</h2>
                 <p>Cine cumpără în numele altcuiva trebuie să greșească în siguranță, așa că Pândar este prudent din construcție:</p>
                 <ul>
                     <li><strong>Nu rezolvă CAPTCHA:</strong> O verificare oprește toate cererile și îți trimite un link către pagina privată a browserului, unde o rezolvi tu.</li>
-                    <li><strong>Ritm omenesc:</strong> Un singur browser, o cerere pe rând: un produs armat la circa 30 de secunde, paginile de categorie o dată pe oră.</li>
+                    <li><strong>Ritm omenesc:</strong> Un singur browser, o cerere pe rând: un produs setat pe „Cumpără în campanie” la circa 30 de secunde, paginile de categorie o dată pe oră.</li>
                     <li><strong>Verificat din nou înainte de fiecare clic:</strong> Prețul, vânzătorul, stocul și starea sunt verificate din nou pe pagina produsului înainte de orice adăugare, iar coșul și finalizarea comenzii înainte de fiecare comandă.</li>
                     <li><strong>Limite:</strong> Un produs este adăugat în coș cel mult o dată de fiecare dată când e armat, există o limită zilnică pentru coș și un buton care oprește toate cumpărăturile.</li>
                     <li><strong>Comanda o plasează atingerea ta:</strong> În modul de confirmare, comanda este plasată doar după ce atingi tu, pe o pagină la care ajung doar dispozitivele tale, și doar dacă totalul nu s-a schimbat. Cumpărăturile rămân oprite până le pornești tu.</li>

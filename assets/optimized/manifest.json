@@ -679,7 +679,7 @@
       ]
     },
     "assets/Pandar/card.jpg": {
-      "sha256": "ea9972af5870f87ab294c82fc9d38e4e2f012201b36ff983e19753372bce77d4",
+      "sha256": "3f72970c70560bb7e1062e283044d4e76bcc9460510687c89c47d36984b276c8",
       "width": 1600,
       "height": 900,
       "variants": [
@@ -687,29 +687,29 @@
           "path": "assets/optimized/pandar-card-e3c954ed-320.webp",
           "width": 320,
           "height": 180,
-          "bytes": 7702,
-          "sha256": "1d2d2d7eb003dabcac73b9bf56d1e72ee2e222c15d2268bbd801cda7a87ae1b1"
+          "bytes": 7760,
+          "sha256": "1a37c5cab984ed7d6dd6df2df9181b3fc7c4e84bb5bd0c9374b84cf3e8f0896f"
         },
         {
           "path": "assets/optimized/pandar-card-e3c954ed-640.webp",
           "width": 640,
           "height": 360,
-          "bytes": 22602,
-          "sha256": "8ac8ceb9d60626583680d45bc4d4d9e50709d72d6e6dbb054faf545372694e85"
+          "bytes": 23098,
+          "sha256": "4e13d24f26651cc9866d065eb8b38ee61abc8a220e6e3bdc690e1ec78b7271e9"
         },
         {
           "path": "assets/optimized/pandar-card-e3c954ed-960.webp",
           "width": 960,
           "height": 540,
-          "bytes": 43342,
-          "sha256": "ceb306feb89587ab8bb86d34fecb63096cf4a1d944615c34e72c436a25fb34fe"
+          "bytes": 43156,
+          "sha256": "cf5978ecca698581d5d4d6b3aae0e932796f3fec3b3f0c51032bce7cf120e06c"
         },
         {
           "path": "assets/optimized/pandar-card-e3c954ed-1280.webp",
           "width": 1280,
           "height": 720,
-          "bytes": 64294,
-          "sha256": "ac0bce8bcf17f0804abf61a384eede3a6cf853d4df62ce562f5519987a4220c5"
+          "bytes": 64928,
+          "sha256": "a34dcff5823e62ec85fc414d0bb40d99bd63e6de404c25fe8a04fef6b79967ca"
         }
       ]
     },

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr-FR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar surveille les prix d’eMAG.ro sur votre propre serveur : analyse des catégories toutes les heures, historique des prix et achat automatique qui vous alerte, remplit votre panier ou prépare la commande pour un seul geste sur votre téléphone.">
@@ -80,30 +80,31 @@
                 <h2>Galerie</h2>
                 <p>Toutes les captures d’écran montrent des produits et des prix inventés, issus de la démo intégrée à l’application.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Explorer sur un ordinateur portable en thème sombre : les produits surveillés avec leurs prix, leurs plus bas précédents et leurs vérifications" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Achat automatique sur un ordinateur portable : des produits armés, un produit déjà dans le panier, un article de la liste de souhaits et l’interrupteur qui met en pause tous les achats" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Explorer sur un ordinateur portable en thème sombre : les produits surveillés avec leurs prix et leurs plus bas précédents, et Historique, Achat automatique et Masquer sur chaque carte" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Achat automatique sur un ordinateur portable : des produits achetés pendant une promotion ou toutes les heures, un déjà dans le panier, deux articles de la liste de souhaits et l’interrupteur qui met en pause tous les achats" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="L’historique des prix d’un produit : un mois de relevés en graphique et en tableau, avec le prix le plus bas observé" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="Explorer sur un téléphone en thème clair, avec recherche et filtres" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Achat automatique sur un téléphone en thème sombre : un produit armé, son prix limite et l’écart du prix actuel" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Achat automatique sur un téléphone en thème sombre : un produit acheté pendant une promotion, son prix limite et l’écart du prix actuel" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>Fonctionnalités</h2>
                 <ul>
                     <li><strong>Surveillance de catégories :</strong> Collez le lien d’une catégorie eMAG filtrée et un budget. Toutes les heures, Pândar lit les pages de liste, vérifie les fiches produit qui ont changé et vous alerte une seule fois par baisse de prix, avec des règles sur le vendeur, le stock et les caractéristiques.</li>
                     <li><strong>Achat automatique :</strong> Pour un produit que vous choisissez, décidez ce qui se passe à votre prix : une alerte urgente, le produit ajouté à votre panier eMAG, ou le panier et la commande vérifiés et la commande préparée, pour qu’un seul geste sur votre téléphone la passe.</li>
-                    <li><strong>Liste de souhaits :</strong> Les produits non armés sont vérifiés toutes les six heures, pour connaître le vrai prix avant une promotion. « Tout armer » active toute la liste quand la promotion commence.</li>
+                    <li><strong>Un seul statut par produit :</strong> Acheter pendant une promotion, vérifié toutes les 30 secondes environ ; Acheter toutes les 1 à 12 heures, qui ajoute quand même au panier à votre prix ; Liste de souhaits, vérifiée toutes les six heures et en alerte seulement, pour connaître le vrai prix avant une promotion ; ou En pause. « Tout acheter » active toute la liste quand une promotion commence.</li>
                     <li><strong>Offres reconditionnées :</strong> Les offres « resigilate » (déballées) d’eMAG sont lues sur la fiche produit et signalées avec leur propre prix limite.</li>
-                    <li><strong>Historique des prix :</strong> Chaque relevé de chaque produit et vendeur est conservé, pour comparer une « remise » avec le prix de la semaine dernière.</li>
-                    <li><strong>Téléphone et ordinateur portable :</strong> Explorer, Sélection, Catégories, Achat automatique et État, adaptés aux téléphones, tablettes et ordinateurs portables, en thème clair et sombre.</li>
+                    <li><strong>Historique des prix :</strong> Chaque relevé de chaque produit et vendeur est conservé, pour comparer une « remise » avec le prix de la semaine dernière. Un produit de la liste de souhaits sans prix limite vous alerte quand son prix passe sous tous les relevés précédents.</li>
+                    <li><strong>Explorer à votre façon :</strong> Masquez les produits qui ne vous intéressent pas, ajoutez un produit à l’achat automatique directement depuis sa carte, et n’affichez que ce qui y est déjà.</li>
+                    <li><strong>Téléphone et ordinateur portable :</strong> Explorer, Catégories, Achat automatique et État, adaptés aux téléphones, tablettes et ordinateurs portables, en thème clair et sombre.</li>
                 </ul>
 
                 <h2>Des achats qui restent sûrs</h2>
                 <p>Acheter pour le compte de quelqu’un doit échouer sans danger, alors Pândar est prudent par conception :</p>
                 <ul>
                     <li><strong>Aucune résolution de CAPTCHA :</strong> Une vérification met toutes les requêtes en pause et vous envoie un lien vers la page privée du navigateur, où vous la résolvez vous-même.</li>
-                    <li><strong>Un rythme humain :</strong> Un seul navigateur, une requête à la fois : un produit armé toutes les 30 secondes environ, les pages de catégorie une fois par heure.</li>
+                    <li><strong>Un rythme humain :</strong> Un seul navigateur, une requête à la fois : un produit en « Acheter pendant une promotion » toutes les 30 secondes environ, les pages de catégorie une fois par heure.</li>
                     <li><strong>Revérifié avant chaque clic :</strong> Le prix, le vendeur, le stock et l’état sont revérifiés sur la fiche produit avant tout ajout, et le panier et la commande avant chaque achat.</li>
                     <li><strong>Des limites :</strong> Un produit est ajouté au panier au plus une fois par armement, il y a une limite quotidienne de panier et un interrupteur qui met en pause tous les achats.</li>
                     <li><strong>Votre geste passe la commande :</strong> En mode confirmation, la commande n’est passée qu’après votre geste, sur une page accessible uniquement depuis vos propres appareils, et seulement si le total n’a pas changé. Les achats restent désactivés tant que vous ne les activez pas.</li>
