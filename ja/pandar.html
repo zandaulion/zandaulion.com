@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-JP" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar は自分のサーバーで eMAG.ro の価格を見張ります。カテゴリーの毎時スキャン、価格履歴、そして通知・カートへの追加・スマートフォンでワンタップするだけの注文準備を行う自動購入を備えています。">
@@ -80,30 +80,31 @@
                 <h2>ギャラリー</h2>
                 <p>スクリーンショットはすべて、アプリ内蔵のデモに含まれる架空の商品と価格です。</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="ダークテーマのノートパソコンでの「探す」：見張り中の商品と、その価格、過去の最安値、チェック状況" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="ノートパソコンでの自動購入：有効にした商品、カートに入った商品、ウィッシュリストの商品、すべての購入を一時停止するスイッチ" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="ダークテーマのノートパソコンでの「探す」：見張り中の商品とその価格・過去の最安値、各カードの「履歴」「自動購入」「非表示」" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="ノートパソコンでの自動購入：セール中または 1 時間ごとに購入する商品、カートに入った商品 1 つ、ウィッシュリストの商品 2 つ、すべての購入を一時停止するスイッチ" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="商品の価格履歴：1 か月分の記録をグラフと表で表示し、観測した最安値も示します" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="ライトテーマのスマートフォンでの「探す」。検索とフィルター付き" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="ダークテーマのスマートフォンでの自動購入：有効にした商品、その上限価格、現在の価格がどれだけ上回っているか" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="ダークテーマのスマートフォンでの自動購入：セール中に購入する商品、その上限価格、現在の価格がどれだけ上回っているか" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>機能</h2>
                 <ul>
                     <li><strong>カテゴリーの見張り：</strong> 絞り込んだ eMAG のカテゴリーのリンクと予算を貼り付けます。Pândar は毎時一覧ページを読み、変化した商品ページを確認し、値下がりごとに一度だけ知らせます。販売者、在庫、商品の詳細についてのルールも設定できます。</li>
                     <li><strong>自動購入：</strong> 選んだ商品が希望価格になったときの動作を決められます。緊急の通知、eMAG のカートへの追加、またはカートと注文手続きを確認して注文を準備し、スマートフォンでのワンタップで確定、のいずれかです。</li>
-                    <li><strong>ウィッシュリスト：</strong> 有効にしていない商品は 6 時間ごとに確認されるので、セール前に本当の価格がわかります。セールが始まったら「すべて有効」でリスト全体をオンにできます。</li>
+                    <li><strong>商品ごとにひとつのステータス：</strong> 約 30 秒ごとに確認する「セール中に購入」、希望価格になればカートに入れる「1〜12 時間ごとに購入」、セール前に本当の価格を知るため 6 時間ごとに確認して通知だけ行う「ウィッシュリスト」、または「一時停止」。セールが始まったら「すべて購入」でリスト全体をオンにできます。</li>
                     <li><strong>開封済み品のオファー：</strong> eMAG の開封済み品（Resigilate）のオファーを商品ページから読み取り、専用の上限価格で知らせます。</li>
-                    <li><strong>価格履歴：</strong> すべての商品と販売者の記録を残すので、「割引」が先週の価格と比べて本物かを確かめられます。</li>
-                    <li><strong>スマートフォンとノートパソコン：</strong> 「探す」「候補」「カテゴリー」「自動購入」「状態」を、スマートフォン、タブレット、ノートパソコン向けのレイアウトで、ライトとダークの両テーマで表示します。</li>
+                    <li><strong>価格履歴：</strong> すべての商品と販売者の記録を残すので、「割引」が先週の価格と比べて本物かを確かめられます。上限価格のないウィッシュリストの商品は、価格がこれまでのどの記録よりも下がったときに知らせます。</li>
+                    <li><strong>自分好みに探す：</strong> 興味のない商品は非表示にし、カードから直接自動購入に追加し、自動購入に入っている商品だけを表示できます。</li>
+                    <li><strong>スマートフォンとノートパソコン：</strong> 「探す」「カテゴリー」「自動購入」「状態」を、スマートフォン、タブレット、ノートパソコン向けのレイアウトで、ライトとダークの両テーマで表示します。</li>
                 </ul>
 
                 <h2>購入を安全に保つしくみ</h2>
                 <p>人の代わりに買うなら、失敗するときも安全でなければなりません。そのため Pândar は設計から慎重です。</p>
                 <ul>
                     <li><strong>CAPTCHA は解かない：</strong> 確認画面が出るとすべてのリクエストを止め、非公開のブラウザーページへのリンクを送ります。そこであなた自身が解きます。</li>
-                    <li><strong>人間のペース：</strong> ブラウザーは 1 つ、リクエストは 1 回に 1 つ。有効な商品は約 30 秒ごと、カテゴリーページは 1 時間に 1 回です。</li>
+                    <li><strong>人間のペース：</strong> ブラウザーは 1 つ、リクエストは 1 回に 1 つ。「セール中に購入」の商品は約 30 秒ごと、カテゴリーページは 1 時間に 1 回です。</li>
                     <li><strong>クリックのたびに再確認：</strong> カートに入れる前に商品ページで価格、販売者、在庫、状態を確認し直し、注文の前にはカートと注文手続きを確認します。</li>
                     <li><strong>上限：</strong> 1 回有効にするごとにカートへの追加は最大 1 回、1 日のカート上限があり、すべての購入を一時停止するスイッチもあります。</li>
                     <li><strong>注文を確定するのはあなたのタップ：</strong> 確認モードでは、自分の端末からしか開けないページであなたがタップし、合計金額が変わっていない場合にだけ注文が確定します。購入はあなたがオンにするまでオフのままです。</li>

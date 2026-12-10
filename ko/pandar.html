@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko-KR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar는 내 서버에서 eMAG.ro 가격을 지켜봅니다. 매시간 카테고리 스캔, 가격 기록, 그리고 알림을 보내거나 장바구니에 담거나 휴대폰에서 한 번만 탭하면 되도록 주문을 준비하는 자동 구매를 제공합니다.">
@@ -80,30 +80,31 @@
                 <h2>갤러리</h2>
                 <p>모든 스크린샷은 앱에 내장된 데모의 가상 상품과 가격입니다.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="다크 테마 노트북의 ‘탐색’: 지켜보는 상품과 가격, 이전 최저가, 확인 상태" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="노트북의 자동 구매: 활성화한 상품, 이미 장바구니에 담긴 상품, 위시리스트 항목, 모든 구매를 일시 중지하는 스위치" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="다크 테마 노트북의 ‘탐색’: 지켜보는 상품과 가격, 이전 최저가, 그리고 카드마다 있는 기록·자동 구매·숨기기 버튼" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="노트북의 자동 구매: 행사 중이나 매시간 구매하는 상품, 이미 장바구니에 담긴 상품 하나, 위시리스트 항목 두 개, 모든 구매를 일시 중지하는 스위치" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="상품의 가격 기록: 한 달 동안의 측정값을 그래프와 표로 보여 주고, 관측된 최저가도 표시합니다" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="라이트 테마 휴대폰의 ‘탐색’. 검색과 필터 포함" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="다크 테마 휴대폰의 자동 구매: 활성화한 상품, 상한 가격, 현재 가격이 얼마나 높은지" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="다크 테마 휴대폰의 자동 구매: 행사 중에 구매하는 상품, 상한 가격, 현재 가격이 얼마나 높은지" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>기능</h2>
                 <ul>
                     <li><strong>카테고리 감시:</strong> 필터를 건 eMAG 카테고리 링크와 예산을 붙여 넣으세요. Pândar는 매시간 목록 페이지를 읽고, 바뀐 상품 페이지를 확인하고, 가격이 내려갈 때마다 한 번씩 알려 줍니다. 판매자, 재고, 상품 정보에 대한 규칙도 정할 수 있습니다.</li>
                     <li><strong>자동 구매:</strong> 고른 상품이 내 가격이 되면 어떻게 할지 정하세요. 긴급 알림, eMAG 장바구니에 담기, 또는 장바구니와 결제 과정을 확인하고 주문을 준비해 휴대폰에서 한 번 탭하면 주문되게 하기 중에서 고를 수 있습니다.</li>
-                    <li><strong>위시리스트:</strong> 활성화하지 않은 상품은 6시간마다 확인하므로 할인 행사 전에 실제 가격을 알 수 있습니다. 행사가 시작되면 ‘모두 활성화’로 목록 전체를 켤 수 있습니다.</li>
+                    <li><strong>상품마다 하나의 상태:</strong> 약 30초마다 확인하는 ‘행사 중 구매’, 내 가격이 되면 그래도 장바구니에 담는 ‘1~12시간마다 구매’, 행사 전에 실제 가격을 알 수 있도록 6시간마다 확인하고 알림만 보내는 ‘위시리스트’, 또는 ‘일시 중지’. 행사가 시작되면 ‘모두 구매’로 목록 전체를 켤 수 있습니다.</li>
                     <li><strong>재포장 상품:</strong> eMAG의 재포장(Resigilate) 상품을 상품 페이지에서 읽어 별도의 상한 가격으로 알려 줍니다.</li>
-                    <li><strong>가격 기록:</strong> 모든 상품과 판매자의 측정값을 모두 남기므로, ‘할인’이 지난주 가격에 비해 진짜인지 확인할 수 있습니다.</li>
-                    <li><strong>휴대폰과 노트북:</strong> 탐색, 후보, 카테고리, 자동 구매, 상태 화면을 휴대폰, 태블릿, 노트북에 맞는 레이아웃으로, 라이트와 다크 테마로 제공합니다.</li>
+                    <li><strong>가격 기록:</strong> 모든 상품과 판매자의 측정값을 모두 남기므로, ‘할인’이 지난주 가격에 비해 진짜인지 확인할 수 있습니다. 상한 가격이 없는 위시리스트 상품은 가격이 이전 모든 측정값보다 낮아지면 알려 줍니다.</li>
+                    <li><strong>내 방식대로 탐색:</strong> 관심 없는 상품은 숨기고, 카드에서 바로 자동 구매에 추가하고, 이미 자동 구매에 있는 상품만 볼 수 있습니다.</li>
+                    <li><strong>휴대폰과 노트북:</strong> 탐색, 카테고리, 자동 구매, 상태 화면을 휴대폰, 태블릿, 노트북에 맞는 레이아웃으로, 라이트와 다크 테마로 제공합니다.</li>
                 </ul>
 
                 <h2>구매를 안전하게 지키는 방법</h2>
                 <p>누군가를 대신해 사는 일은 실패하더라도 안전해야 합니다. 그래서 Pândar는 설계부터 신중합니다.</p>
                 <ul>
                     <li><strong>CAPTCHA는 풀지 않음:</strong> 확인 절차가 나타나면 모든 요청을 멈추고, 비공개 브라우저 페이지 링크를 보내 사용자가 직접 풀게 합니다.</li>
-                    <li><strong>사람의 속도:</strong> 브라우저는 하나, 요청은 한 번에 하나. 활성화한 상품은 약 30초마다, 카테고리 페이지는 한 시간에 한 번입니다.</li>
+                    <li><strong>사람의 속도:</strong> 브라우저는 하나, 요청은 한 번에 하나. ‘행사 중 구매’ 상품은 약 30초마다, 카테고리 페이지는 한 시간에 한 번입니다.</li>
                     <li><strong>클릭할 때마다 다시 확인:</strong> 장바구니에 담기 전에 상품 페이지에서 가격, 판매자, 재고, 상태를 다시 확인하고, 주문 전마다 장바구니와 결제 과정을 확인합니다.</li>
                     <li><strong>한도:</strong> 한 번 활성화할 때마다 장바구니에는 최대 한 번만 담고, 하루 장바구니 한도와 모든 구매를 일시 중지하는 스위치가 있습니다.</li>
                     <li><strong>주문은 사용자의 탭으로:</strong> 확인 모드에서는 내 기기만 접근할 수 있는 페이지에서 사용자가 탭하고, 총액이 바뀌지 않았을 때만 주문이 이루어집니다. 구매 기능은 직접 켜기 전까지 꺼져 있습니다.</li>

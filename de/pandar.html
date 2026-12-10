@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de-DE" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar behält die Preise auf eMAG.ro auf deinem eigenen Server im Blick: stündliche Kategorie-Scans, Preisverlauf und automatisches Kaufen, das dich benachrichtigt, deinen Warenkorb füllt oder die Bestellung für einen einzigen Tipp auf dem Handy vorbereitet.">
@@ -80,30 +80,31 @@
                 <h2>Galerie</h2>
                 <p>Alle Screenshots zeigen erfundene Produkte und Preise aus der eingebauten Demo der App.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Entdecken auf einem Laptop im dunklen Design: beobachtete Produkte mit ihren Preisen, früheren Tiefstständen und Prüfungen" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Auto-Kauf auf einem Laptop: scharfgeschaltete Produkte, ein Produkt schon im Warenkorb, ein Wunschlisten-Eintrag und der Schalter, der alle Käufe pausiert" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="Entdecken auf einem Laptop im dunklen Design: beobachtete Produkte mit ihren Preisen und früheren Tiefstständen, dazu Verlauf, Auto-Kauf und Ausblenden auf jeder Karte" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="Auto-Kauf auf einem Laptop: Produkte, die während einer Aktion oder stündlich gekauft werden, eines schon im Warenkorb, zwei Wunschlisten-Einträge und der Schalter, der alle Käufe pausiert" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="Der Preisverlauf eines Produkts: ein Monat Messwerte als Diagramm und Tabelle, mit dem niedrigsten beobachteten Preis" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="Entdecken auf einem Handy im hellen Design, mit Suche und Filtern" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Auto-Kauf auf einem Handy im dunklen Design: ein scharfgeschaltetes Produkt, sein Preislimit und wie weit der Preis darüber liegt" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="Auto-Kauf auf einem Handy im dunklen Design: ein Produkt, das während einer Aktion gekauft wird, sein Preislimit und wie weit der Preis darüber liegt" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>Funktionen</h2>
                 <ul>
                     <li><strong>Kategorie-Beobachtung:</strong> Füge den Link einer gefilterten eMAG-Kategorie und ein Budget ein. Jede Stunde liest Pândar die Listenseiten, prüft die geänderten Produktseiten und meldet jede Preissenkung einmal, mit Regeln für Verkäufer, Lagerbestand und Produktdetails.</li>
                     <li><strong>Auto-Kauf:</strong> Für ein Produkt deiner Wahl legst du fest, was bei deinem Preis passiert: eine dringende Benachrichtigung, das Produkt in deinem eMAG-Warenkorb, oder Warenkorb und Kasse werden geprüft und die Bestellung vorbereitet, sodass ein Tipp auf dem Handy sie abschickt.</li>
-                    <li><strong>Wunschliste:</strong> Nicht scharfgeschaltete Produkte werden alle sechs Stunden geprüft, damit du den echten Preis vor einer Rabattaktion kennst. „Alle scharfschalten“ aktiviert die ganze Liste, wenn die Aktion beginnt.</li>
+                    <li><strong>Ein Status pro Produkt:</strong> Kaufen während einer Aktion, etwa alle 30 Sekunden geprüft; Kaufen alle 1 bis 12 Stunden, legt es bei deinem Preis trotzdem in den Warenkorb; Wunschliste, alle sechs Stunden geprüft und nur mit Benachrichtigung, damit du den echten Preis vor einer Aktion kennst; oder Pausiert. „Alle kaufen“ schaltet die ganze Liste ein, wenn eine Aktion beginnt.</li>
                     <li><strong>Wiederverpackte Angebote:</strong> Die wiederverpackten Angebote von eMAG werden von der Produktseite gelesen und mit einem eigenen Preislimit gemeldet.</li>
-                    <li><strong>Preisverlauf:</strong> Jeder Messwert jedes Produkts und Verkäufers wird gespeichert, damit sich ein „Rabatt“ mit dem Preis von letzter Woche vergleichen lässt.</li>
-                    <li><strong>Handy und Laptop:</strong> Entdecken, Merkliste, Kategorien, Auto-Kauf und Status, gestaltet für Handys, Tablets und Laptops, in einem hellen und einem dunklen Design.</li>
+                    <li><strong>Preisverlauf:</strong> Jeder Messwert jedes Produkts und Verkäufers wird gespeichert, damit sich ein „Rabatt“ mit dem Preis von letzter Woche vergleichen lässt. Ein Wunschlisten-Produkt ohne Preislimit meldet sich, wenn sein Preis unter alle früheren Messwerte fällt.</li>
+                    <li><strong>Entdecken nach deinem Geschmack:</strong> Blende Produkte aus, die dich nicht interessieren, füge ein Produkt direkt von seiner Karte zum Auto-Kauf hinzu und zeige nur, was schon im Auto-Kauf ist.</li>
+                    <li><strong>Handy und Laptop:</strong> Entdecken, Kategorien, Auto-Kauf und Status, gestaltet für Handys, Tablets und Laptops, in einem hellen und einem dunklen Design.</li>
                 </ul>
 
                 <h2>Wie Kaufen sicher bleibt</h2>
                 <p>Wer für jemand anderen kauft, muss sicher scheitern können. Deshalb ist Pândar von Grund auf vorsichtig:</p>
                 <ul>
                     <li><strong>Keine CAPTCHA-Lösung:</strong> Eine Abfrage pausiert alle Anfragen und schickt dir einen Link zur privaten Browserseite, wo du sie selbst löst.</li>
-                    <li><strong>Menschliches Tempo:</strong> Ein Browser, eine Anfrage nach der anderen: ein scharfgeschaltetes Produkt etwa alle 30 Sekunden, Kategorieseiten einmal pro Stunde.</li>
+                    <li><strong>Menschliches Tempo:</strong> Ein Browser, eine Anfrage nach der anderen: ein Produkt mit „Kaufen während einer Aktion“ etwa alle 30 Sekunden, Kategorieseiten einmal pro Stunde.</li>
                     <li><strong>Vor jedem Klick erneut geprüft:</strong> Preis, Verkäufer, Lagerbestand und Zustand werden vor jedem Hinzufügen erneut auf der Produktseite geprüft, Warenkorb und Kasse vor jeder Bestellung.</li>
                     <li><strong>Grenzen:</strong> Ein Produkt wird pro Scharfschaltung höchstens einmal in den Warenkorb gelegt, es gibt ein tägliches Warenkorb-Limit und einen Schalter, der alle Käufe pausiert.</li>
                     <li><strong>Dein Tipp löst die Bestellung aus:</strong> Im Bestätigungsmodus wird erst nach deinem Tipp bestellt, auf einer Seite, die nur deine eigenen Geräte erreichen, und nur wenn sich der Gesamtbetrag nicht geändert hat. Kaufen bleibt ausgeschaltet, bis du es einschaltest.</li>

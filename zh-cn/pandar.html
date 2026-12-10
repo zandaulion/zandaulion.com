@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against pandar v0.1.0 (commit 6233090, 2026-12-07). -->
+    <!-- Content checked against pandar v0.3.0 (commit a25e643, 2026-12-10). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pândar 在你自己的服务器上盯着 eMAG.ro 的价格：每小时扫描分类、记录价格历史，并提供自动购买功能，可以提醒你、把商品放进购物车，或把订单准备好，只需在手机上点一下。">
@@ -80,30 +80,31 @@
                 <h2>图片集</h2>
                 <p>所有截图均为应用内置演示中的虚构商品和价格。</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="笔记本电脑上深色主题的“浏览”：关注的商品及其价格、以往最低价和检查情况" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
-                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="笔记本电脑上的自动购买：已启用的商品、已放进购物车的商品、心愿单中的商品，以及暂停所有购买的开关" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-dark-explore.jpg" alt="笔记本电脑上深色主题的“浏览”：关注的商品及其价格和以往最低价，每张卡片上都有“历史”“自动购买”和“隐藏”" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
+                    <img src="../assets/Pandar/laptop-light-autobuy.jpg" alt="笔记本电脑上的自动购买：在促销期间或每小时购买的商品、一件已在购物车中的商品、两件心愿单商品，以及暂停所有购买的开关" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                     <img src="../assets/Pandar/laptop-light-history.jpg" alt="某件商品的价格历史：一个月的读数，以图表和表格显示，并标出观察到的最低价" class="gallery-img" loading="lazy" decoding="async" width="1600" height="1007">
                 </div>
                 <div class="gallery-grid">
                     <img src="../assets/Pandar/phone-light-explore.jpg" alt="手机上浅色主题的“浏览”，带搜索和筛选" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
-                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="手机上深色主题的自动购买：一件已启用的商品、它的价格上限，以及当前价格高出多少" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
+                    <img src="../assets/Pandar/phone-dark-autobuy.jpg" alt="手机上深色主题的自动购买：一件在促销期间购买的商品、它的价格上限，以及当前价格高出多少" class="gallery-img" loading="lazy" decoding="async" width="780" height="1688">
                 </div>
 
                 <h2>功能</h2>
                 <ul>
                     <li><strong>分类关注：</strong> 粘贴一个筛选过的 eMAG 分类链接并设定预算。Pândar 每小时读取列表页，检查有变化的商品页，每次降价只提醒一次，并可设置卖家、库存和商品细节的规则。</li>
                     <li><strong>自动购买：</strong> 为你指定的商品选择到价后的动作：紧急提醒、把商品加入你的 eMAG 购物车，或核对购物车和结账信息并准备好订单，只需在手机上点一下即可下单。</li>
-                    <li><strong>心愿单：</strong> 未启用的商品每六小时检查一次，让你在促销前就知道真实价格。促销开始时，“全部启用”可以一次打开整个列表。</li>
+                    <li><strong>每件商品一个状态：</strong> “促销期间购买”，大约每 30 秒检查一次；“每 1 至 12 小时购买”，到你的价位时仍会加入购物车；“心愿单”，每六小时检查一次且只提醒，让你在促销前就知道真实价格；或“暂停”。促销开始时，“全部购买”可以一次打开整个列表。</li>
                     <li><strong>开封商品：</strong> eMAG 的开封（Resigilate）商品报价会从商品页读取，并按其单独的价格上限提醒。</li>
-                    <li><strong>价格历史：</strong> 每件商品、每个卖家的每次读数都会保留，所以可以拿“折扣”和上周的价格比一比。</li>
-                    <li><strong>手机和笔记本电脑：</strong> “浏览”“候选”“分类”“自动购买”和“状态”，适配手机、平板和笔记本电脑，提供浅色和深色主题。</li>
+                    <li><strong>价格历史：</strong> 每件商品、每个卖家的每次读数都会保留，所以可以拿“折扣”和上周的价格比一比。没有价格上限的心愿单商品，会在价格低于以往所有读数时提醒你。</li>
+                    <li><strong>按你的方式浏览：</strong> 隐藏不感兴趣的商品，直接从商品卡片加入自动购买，并只显示已在自动购买中的商品。</li>
+                    <li><strong>手机和笔记本电脑：</strong> “浏览”“分类”“自动购买”和“状态”，适配手机、平板和笔记本电脑，提供浅色和深色主题。</li>
                 </ul>
 
                 <h2>如何保证购买安全</h2>
                 <p>替人购物必须做到出错时也安全，因此 Pândar 在设计上就很谨慎：</p>
                 <ul>
                     <li><strong>不破解 CAPTCHA：</strong> 一旦出现验证，所有请求都会暂停，并给你发送私有浏览器页面的链接，由你亲自完成验证。</li>
-                    <li><strong>人的节奏：</strong> 一个浏览器，一次一个请求：已启用的商品大约每 30 秒检查一次，分类页每小时一次。</li>
+                    <li><strong>人的节奏：</strong> 一个浏览器，一次一个请求：设为“促销期间购买”的商品大约每 30 秒检查一次，分类页每小时一次。</li>
                     <li><strong>每次点击前重新检查：</strong> 在加入购物车前，会在商品页重新核对价格、卖家、库存和成色；每次下单前，还会核对购物车和结账信息。</li>
                     <li><strong>限制：</strong> 每次启用后，一件商品最多加入购物车一次；另有每日购物车上限，以及暂停所有购买的开关。</li>
                     <li><strong>由你点击下单：</strong> 在确认模式下，只有你在一个仅限自己设备访问的页面上点击，并且总价没有变化时，订单才会提交。在你开启之前，购买功能一直关闭。</li>
