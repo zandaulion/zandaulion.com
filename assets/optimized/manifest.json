@@ -609,7 +609,7 @@
       ]
     },
     "assets/OpenBankingHub/card.jpg": {
-      "sha256": "2e0cf90e356cef6b0829aedea069f5c017e0ee97a45f904e1697b5115124f799",
+      "sha256": "80a6928163e41fedaddc934b2c0ac253746d88d834cc65b42d72921ba5f9aad9",
       "width": 1600,
       "height": 900,
       "variants": [
@@ -617,29 +617,29 @@
           "path": "assets/optimized/openbankinghub-card-4c4ebeb2-320.webp",
           "width": 320,
           "height": 180,
-          "bytes": 7436,
-          "sha256": "34fbb1af5ce6b15a5d94bb8c186d911763b42de90a8d7161102bc0e48e6243df"
+          "bytes": 8108,
+          "sha256": "fd8add6126baf243f622d7a919c905331b28a5e54a7251f6db7a1e0da4277d39"
         },
         {
           "path": "assets/optimized/openbankinghub-card-4c4ebeb2-640.webp",
           "width": 640,
           "height": 360,
-          "bytes": 19380,
-          "sha256": "210c654bdcc5a5a47da0c0b744e80e326165c0d3e7768998dba3dcd2b845cda9"
+          "bytes": 22326,
+          "sha256": "13d68440c55e4f4f1f52d2563a10270c75cd007948411d3a7c29ad71be534f18"
         },
         {
           "path": "assets/optimized/openbankinghub-card-4c4ebeb2-960.webp",
           "width": 960,
           "height": 540,
-          "bytes": 35750,
-          "sha256": "a8d580b5ad5be545b91917f9057e08ad330585f18a5c20c52c4fcef6ece15d00"
+          "bytes": 40854,
+          "sha256": "8f4d57fe7cf0e4af70ffcb66dfd4d960599d590fa5b9a9a26a08235c5c0d36aa"
         },
         {
           "path": "assets/optimized/openbankinghub-card-4c4ebeb2-1280.webp",
           "width": 1280,
           "height": 720,
-          "bytes": 53778,
-          "sha256": "99cfc2e12957a76782aae6872c0d4f665a07b198c207264e60e2bd5c70b011b4"
+          "bytes": 59232,
+          "sha256": "8ebb8b1b20609f7761ff35337ffe1f3e1c846d4c41613677aa60964d0f87f150"
         }
       ]
     },
