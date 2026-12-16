@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de-DE" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.1.0 (commit c88b9b8, 2026-12-16). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard macht aus einem reMarkable 2 ein kabelloses Wanddisplay für Wetter, Termine und Raumtemperaturen. Das Tablet wacht alle 30 Minuten auf, lädt ein neues Bild aus dem Heimnetz und schläft wieder ein.">
@@ -78,9 +78,10 @@
                 <p>reMarkable Wall Dashboard ist ein unabhängiges Projekt und steht in keiner Verbindung zu reMarkable.</p>
 
                 <h2>Galerie</h2>
-                <p>Eine Demo-Darstellung mit erfundenen Daten. Die Texte des Dashboards sind auf Rumänisch.</p>
-                <div class="gallery-grid" style="grid-template-columns: minmax(0, 420px);">
-                    <img src="../assets/RemarkableWallDashboard/demo.png" alt="Das Wand-Dashboard: die Außentemperatur, das Thermostat zu Hause mit einem 48-Stunden-Diagramm, Kleidungstipps, die Termine, eine 5-Tage-Vorhersage und drei kleinere Karten für andere Orte" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                <p>Demo-Darstellungen mit erfundenen Daten: das vollständige Layout mit Thermostat und das Start-Layout ohne. Die Texte des Dashboards sind auf Rumänisch.</p>
+                <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 420px));">
+                    <img src="../assets/RemarkableWallDashboard/demo.png" alt="Das vollständige Layout: die Außentemperatur, die Temperatur zu Hause mit dem Sollwert des Thermostats und einem 48-Stunden-Diagramm, Kleidungstipps, die Termine, eine 5-Tage-Vorhersage als Temperaturbalken und drei kleinere Karten für andere Orte" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                    <img src="../assets/RemarkableWallDashboard/example.png" alt="Das Start-Layout ohne Thermostat: die Außentemperatur, Kleidungstipps, eine längere Terminliste und die 5-Tage-Vorhersage als Temperaturbalken" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
                 </div>
 
                 <h2>Was es zeigt</h2>
@@ -89,7 +90,7 @@
                     <li><strong>Zu Hause:</strong> Die Innentemperatur, die Solltemperatur des Thermostats und ein 48-Stunden-Diagramm mit markierten Heizphasen, aus der App Thermostat Monitor.</li>
                     <li><strong>Was anziehen:</strong> Ein einzeiliger Vorschlag mit Piktogrammen für Jacke, Stiefel, Mütze, Handschuhe oder Regenschirm, abhängig von gefühlter Temperatur, Wind, Regen, Schnee und UV in den kommenden Stunden.</li>
                     <li><strong>Termine:</strong> Die nächsten drei Tage aus jedem iCal-Kalender, auch über die geheime Adresse von Google Calendar. Private Termine erscheinen nur als „beschäftigt“.</li>
-                    <li><strong>Vorhersage und andere Orte:</strong> Eine 5-Tage-Vorhersage und kleine Karten für andere Wohnungen mit Innentemperatur, Warnungen wie Kälte oder schwacher Sensorbatterie und dem Wetter dort.</li>
+                    <li><strong>Vorhersage und andere Orte:</strong> Eine 5-Tage-Vorhersage als Balken vom Tiefst- zum Höchstwert auf einer gemeinsamen Skala und kleine Karten für andere Wohnungen mit Innentemperatur, Warnungen wie Kälte oder schwacher Sensorbatterie und dem Wetter dort.</li>
                 </ul>
 
                 <h2>Wie es funktioniert</h2>
@@ -112,7 +113,7 @@
 
                 <h2>Unter der Haube</h2>
                 <p>reMarkable Wall Dashboard ist in Python geschrieben. Jeder Bereich des Bildschirms ist ein kleines Widget mit eigener Jinja-Vorlage, angeordnet auf einem 12-Spalten-Raster aus einer Konfigurationsdatei. Ein Headless-Chromium macht aus der Seite ein Bild. Ein Demo-Modus zeichnet das ganze Dashboard aus generierten Daten, ohne Tablet oder Netzwerk, und die Tests laufen damit.</p>
-                <p>Auf dem Tablet stellt ein systemd-Sleep-Hook den Weckalarm und startet jede Aktualisierung; installiert und entfernt wird er über SSH. Solange das Tablet über USB mit Strom versorgt wird, bleibt es wach und ist immer erreichbar. In ersten Tests kostete ein Aufwachen alle 5 Minuten etwa 0,6 % Akku pro Stunde, die standardmäßigen 30 Minuten sollten also mehrere Wochen reichen. Das Projekt ist Open Source unter der GPL-3.0-Lizenz.</p>
+                <p>Auf dem Tablet stellt ein systemd-Sleep-Hook den Weckalarm und startet jede Aktualisierung; installiert und entfernt wird er über SSH. Solange das Tablet über USB mit Strom versorgt wird, bleibt es wach und ist immer erreichbar. Gemessen im Standardabstand von 30 Minuten sinkt der Akku um etwa 2 % am Tag, eine volle Ladung reicht also etwa 7 Wochen. Das Projekt ist Open Source unter der GPL-3.0-Lizenz.</p>
             </div>
         </div>
 

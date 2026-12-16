@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US" data-theme="light">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.1.0 (commit c88b9b8, 2026-12-16). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard turns a reMarkable 2 into a cordless wall display for the weather, your agenda and home temperatures. The tablet wakes every 30 minutes, downloads a fresh picture from your home network and goes back to sleep.">
@@ -78,9 +78,10 @@
                 <p>reMarkable Wall Dashboard is an independent project and is not affiliated with reMarkable.</p>
 
                 <h2>Gallery</h2>
-                <p>A demo render with made-up data. The dashboard&rsquo;s text is in Romanian.</p>
-                <div class="gallery-grid" style="grid-template-columns: minmax(0, 420px);">
-                    <img src="assets/RemarkableWallDashboard/demo.png" alt="The wall dashboard: the temperature outside, the home thermostat with a 48-hour chart, what to wear, the agenda, a 5-day forecast and three smaller cards for other places" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                <p>Demo renders with made-up data: the full layout with a thermostat, and the starter layout without one. The dashboard&rsquo;s text is in Romanian.</p>
+                <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 420px));">
+                    <img src="assets/RemarkableWallDashboard/demo.png" alt="The full layout: the temperature outside, the home temperature with its thermostat target and a 48-hour chart, what to wear, the agenda, a 5-day forecast as temperature bars and three smaller cards for other places" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                    <img src="assets/RemarkableWallDashboard/example.png" alt="The starter layout without a thermostat: the temperature outside, what to wear, a longer agenda and the 5-day forecast as temperature bars" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
                 </div>
 
                 <h2>What it shows</h2>
@@ -89,7 +90,7 @@
                     <li><strong>Home:</strong> The indoor temperature, the thermostat&rsquo;s target, and a 48-hour chart with the heating periods marked, from the Thermostat Monitor app.</li>
                     <li><strong>What to wear:</strong> A one-line suggestion with pictograms for a jacket, boots, a hat, gloves or an umbrella, based on the feels-like temperature, wind, rain, snow and UV over the coming hours.</li>
                     <li><strong>Agenda:</strong> The next three days from any iCal calendar, including Google Calendar&rsquo;s secret address. Private events show only as busy.</li>
-                    <li><strong>Forecast and other places:</strong> A 5-day forecast, and small cards for other homes with their indoor temperature, alerts such as cold or a low sensor battery, and the weather there.</li>
+                    <li><strong>Forecast and other places:</strong> A 5-day forecast drawn as low-to-high temperature bars on one shared scale, and small cards for other homes with their indoor temperature, alerts such as cold or a low sensor battery, and the weather there.</li>
                 </ul>
 
                 <h2>How it works</h2>
@@ -112,7 +113,7 @@
 
                 <h2>Under the hood</h2>
                 <p>reMarkable Wall Dashboard is written in Python. Each part of the screen is a small widget with its own Jinja template, laid out on a 12-column grid from a configuration file. Headless Chromium turns the page into an image. A demo mode draws the whole dashboard from generated data, with no tablet or network needed, and the tests run against it.</p>
-                <p>On the tablet, a systemd sleep hook sets the wake alarm and starts each refresh, and it is installed and removed over SSH. While the tablet is on USB power it stays awake, so it can always be reached. In early tests, waking every 5 minutes used about 0.6% of the battery an hour, so the default 30 minutes should last several weeks. The project is open source under the GPL-3.0 licence.</p>
+                <p>On the tablet, a systemd sleep hook sets the wake alarm and starts each refresh, and it is installed and removed over SSH. While the tablet is on USB power it stays awake, so it can always be reached. Measured at the default 30 minutes, the battery drops about 2% a day, so a full charge lasts about 7 weeks. The project is open source under the GPL-3.0 licence.</p>
             </div>
         </div>
 

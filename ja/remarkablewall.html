@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-JP" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.1.0 (commit c88b9b8, 2026-12-16). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard は、reMarkable 2 を天気・予定・家の室温を表示するコードレスの壁掛けディスプレイにします。タブレットは 30 分ごとに目を覚まし、自宅のネットワークから新しい画像をダウンロードして、また眠りにつきます。">
@@ -78,9 +78,10 @@
                 <p>reMarkable Wall Dashboard は独立したプロジェクトであり、reMarkable 社とは関係ありません。</p>
 
                 <h2>ギャラリー</h2>
-                <p>架空のデータで描いたデモ画像です。ダッシュボードの文字はルーマニア語です。</p>
-                <div class="gallery-grid" style="grid-template-columns: minmax(0, 420px);">
-                    <img src="../assets/RemarkableWallDashboard/demo.png" alt="壁掛けダッシュボード：外の気温、48 時間グラフ付きの家のサーモスタット、服装のアドバイス、予定、5 日間予報、ほかの場所の小さなカード 3 枚" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                <p>架空のデータで描いたデモ画像です。サーモスタットありの完全なレイアウトと、サーモスタットなしの初期レイアウトです。ダッシュボードの文字はルーマニア語です。</p>
+                <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 420px));">
+                    <img src="../assets/RemarkableWallDashboard/demo.png" alt="完全なレイアウト：外の気温、サーモスタットの設定温度と 48 時間グラフ付きの家の室温、服装のアドバイス、予定、気温バーで示す 5 日間予報、ほかの場所の小さなカード 3 枚" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                    <img src="../assets/RemarkableWallDashboard/example.png" alt="サーモスタットなしの初期レイアウト：外の気温、服装のアドバイス、長めの予定、気温バーで示す 5 日間予報" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
                 </div>
 
                 <h2>表示する内容</h2>
@@ -89,7 +90,7 @@
                     <li><strong>家：</strong> 室温、サーモスタットの設定温度、暖房の時間帯を示した 48 時間グラフ。データは Thermostat Monitor アプリから。</li>
                     <li><strong>何を着るか：</strong> これからの数時間の体感温度、風、雨、雪、紫外線をもとに、ジャケット、ブーツ、帽子、手袋、傘のピクトグラム付きで一行のアドバイスを表示します。</li>
                     <li><strong>予定：</strong> iCal カレンダー（Google Calendar の非公開アドレスも可）から今後 3 日間を表示します。非公開の予定は「予定あり」とだけ表示されます。</li>
-                    <li><strong>予報とほかの場所：</strong> 5 日間予報と、ほかの住まいの小さなカード。室温、寒さやセンサーの電池残量低下などの警告、その場所の天気を表示します。</li>
+                    <li><strong>予報とほかの場所：</strong> 5 日間予報を、共通の目盛りの上に最低気温から最高気温までのバーで描きます。ほかの住まいの小さなカードには、室温、寒さやセンサーの電池残量低下などの警告、その場所の天気を表示します。</li>
                 </ul>
 
                 <h2>仕組み</h2>
@@ -112,7 +113,7 @@
 
                 <h2>ボンネットの下で</h2>
                 <p>reMarkable Wall Dashboard は Python で書かれています。画面の各部分は独自の Jinja テンプレートを持つ小さなウィジェットで、設定ファイルに従って 12 列のグリッドに配置されます。ヘッドレスの Chromium がページを画像に変換します。デモモードでは、タブレットもネットワークもなしに、生成したデータでダッシュボード全体を描き、テストもこれで実行します。</p>
-                <p>タブレットでは、systemd のスリープフックが起床アラームを設定し、更新を開始します。インストールと削除は SSH で行います。USB 給電中は眠らないため、いつでも接続できます。初期のテストでは 5 分ごとの起床で 1 時間あたり約 0.6% の電池を消費したので、標準の 30 分間隔なら数週間もつはずです。プロジェクトは GPL-3.0 ライセンスのオープンソースです。</p>
+                <p>タブレットでは、systemd のスリープフックが起床アラームを設定し、更新を開始します。インストールと削除は SSH で行います。USB 給電中は眠らないため、いつでも接続できます。標準の 30 分間隔で測定すると電池は 1 日に約 2% 減るので、満充電で約 7 週間もちます。プロジェクトは GPL-3.0 ライセンスのオープンソースです。</p>
             </div>
         </div>
 

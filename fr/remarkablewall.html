@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr-FR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against remarkable-wall-dashboard v1.0.1 (commit bbc311f, 2026-12-03). -->
+    <!-- Content checked against remarkable-wall-dashboard v1.1.0 (commit c88b9b8, 2026-12-16). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="reMarkable Wall Dashboard transforme une reMarkable 2 en écran mural sans fil pour la météo, votre agenda et les températures de la maison. La tablette se réveille toutes les 30 minutes, télécharge une nouvelle image depuis votre réseau domestique et se rendort.">
@@ -78,9 +78,10 @@
                 <p>reMarkable Wall Dashboard est un projet indépendant, sans lien avec reMarkable.</p>
 
                 <h2>Galerie</h2>
-                <p>Un rendu de démonstration avec des données inventées. Les textes du tableau de bord sont en roumain.</p>
-                <div class="gallery-grid" style="grid-template-columns: minmax(0, 420px);">
-                    <img src="../assets/RemarkableWallDashboard/demo.png" alt="Le tableau mural : la température extérieure, le thermostat de la maison avec un graphique sur 48 heures, quoi porter, l’agenda, des prévisions sur 5 jours et trois petites cartes pour d’autres lieux" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                <p>Des rendus de démonstration avec des données inventées : la disposition complète avec un thermostat, et la disposition de départ sans. Les textes du tableau de bord sont en roumain.</p>
+                <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 420px));">
+                    <img src="../assets/RemarkableWallDashboard/demo.png" alt="La disposition complète : la température extérieure, la température de la maison avec la consigne du thermostat et un graphique sur 48 heures, quoi porter, l’agenda, des prévisions sur 5 jours en barres de température et trois petites cartes pour d’autres lieux" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
+                    <img src="../assets/RemarkableWallDashboard/example.png" alt="La disposition de départ sans thermostat : la température extérieure, quoi porter, un agenda plus long et les prévisions sur 5 jours en barres de température" class="gallery-img" loading="lazy" decoding="async" width="1404" height="1872">
                 </div>
 
                 <h2>Ce qu’il affiche</h2>
@@ -89,7 +90,7 @@
                     <li><strong>À la maison :</strong> La température intérieure, la consigne du thermostat et un graphique sur 48 heures avec les périodes de chauffe, depuis l’application Thermostat Monitor.</li>
                     <li><strong>Quoi porter :</strong> Une suggestion en une ligne avec des pictogrammes pour une veste, des bottes, un bonnet, des gants ou un parapluie, selon la température ressentie, le vent, la pluie, la neige et les UV des prochaines heures.</li>
                     <li><strong>Agenda :</strong> Les trois prochains jours de n’importe quel calendrier iCal, y compris l’adresse secrète de Google Calendar. Les événements privés s’affichent seulement comme « occupé ».</li>
-                    <li><strong>Prévisions et autres lieux :</strong> Des prévisions sur 5 jours et de petites cartes pour d’autres logements, avec leur température intérieure, des alertes comme le froid ou une pile de capteur faible, et la météo sur place.</li>
+                    <li><strong>Prévisions et autres lieux :</strong> Des prévisions sur 5 jours dessinées en barres du minimum au maximum sur une même échelle, et de petites cartes pour d’autres logements, avec leur température intérieure, des alertes comme le froid ou une pile de capteur faible, et la météo sur place.</li>
                 </ul>
 
                 <h2>Comment ça marche</h2>
@@ -112,7 +113,7 @@
 
                 <h2>Sous le capot</h2>
                 <p>reMarkable Wall Dashboard est écrit en Python. Chaque partie de l’écran est un petit widget avec son propre modèle Jinja, placé sur une grille de 12 colonnes à partir d’un fichier de configuration. Chromium sans interface transforme la page en image. Un mode démo dessine tout le tableau de bord à partir de données générées, sans tablette ni réseau, et les tests s’appuient dessus.</p>
-                <p>Sur la tablette, un hook de veille systemd programme l’alarme de réveil et lance chaque actualisation ; il s’installe et se désinstalle par SSH. Tant que la tablette est alimentée en USB, elle reste éveillée et donc toujours joignable. Lors des premiers tests, un réveil toutes les 5 minutes consommait environ 0,6 % de batterie par heure ; l’intervalle par défaut de 30 minutes devrait donc tenir plusieurs semaines. Le projet est open source sous licence GPL-3.0.</p>
+                <p>Sur la tablette, un hook de veille systemd programme l’alarme de réveil et lance chaque actualisation ; il s’installe et se désinstalle par SSH. Tant que la tablette est alimentée en USB, elle reste éveillée et donc toujours joignable. Mesurée à l’intervalle par défaut de 30 minutes, la batterie baisse d’environ 2 % par jour : une charge complète tient donc environ 7 semaines. Le projet est open source sous licence GPL-3.0.</p>
             </div>
         </div>
 
