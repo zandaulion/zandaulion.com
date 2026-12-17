@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja-JP" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against open-banking-hub commit 68f68e2 (0.9.0, 2026-12-15). -->
+    <!-- Content checked against open-banking-hub commit 32b29a2 (0.10.0, 2026-12-17). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Open Banking Hub は、自分の銀行口座をセルフホストで読み取り専用に表示します。正直な月ごとの支出、サブスクリプションと請求、週ごとのまとめ、プライベートなスマートフォンアプリ、AI アシスタント向けの情報を伏せた MCP サーバーを備えています。">
@@ -80,18 +80,18 @@
                 <h2>ギャラリー</h2>
                 <p>スクリーンショットはすべて、アプリ内蔵のデモによる架空のデータです。ノートパソコンでは画面の幅を生かし、サイドバー、1行ずつ確認できる表、そしてリストの横に開く支払いや支払先を表示します。</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/OpenBankingHub/desktop-month.jpg" alt="ノートパソコンの月：数字とこれから出ていくお金を、全月のグラフの横に表示。各月末の借入額はゼロより下に示します" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
-                    <img src="../assets/OpenBankingHub/desktop-activity.jpg" alt="ノートパソコンのアクティビティ：支払いを表で表示し、選んだ支払いをサイドパネルで開く" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
+                    <img src="../assets/OpenBankingHub/desktop-month.jpg" alt="ノートパソコンの月：数字、これから出ていくお金、現在の状況を、全月のグラフの横に表示。各月末の借入額はゼロより下に示します" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
+                    <img src="../assets/OpenBankingHub/desktop-activity.jpg" alt="ノートパソコンのアクティビティ：カテゴリを色分けした支払いの表と、横のパネルに開いた選択中の支払い" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                     <img src="../assets/OpenBankingHub/desktop-recurring.jpg" alt="ノートパソコンの定期：グラフの横に合計、収入の横に定期的な支払いの表" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                     <img src="../assets/OpenBankingHub/desktop-accounts.jpg" alt="ノートパソコンの口座：残高と月ごとの純資産を、クレジットカードとグループの横に表示" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                 </div>
                 <div class="gallery-grid">
-                    <img src="../assets/OpenBankingHub/month-light.jpg" alt="月：ここまでの支出、収入、残り、これから出ていくお金、そして借入額をゼロより下に示した全月のグラフ" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="../assets/OpenBankingHub/month-light.jpg" alt="月：ここまでの支出、収入、残り、これから出ていくお金、現在の状況、そして借入額をゼロより下に示した全月のグラフ" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/recurring-light.jpg" alt="定期：前月からの変化を示す定期的な支払いと、定期的な収入" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/accounts-light.jpg" alt="口座：残高と月ごとの純資産、明細書から追加したクレジットカード、グループに入れた子どもの口座" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/card-light.jpg" alt="明細書から追加したクレジットカード：利用残高、限度額、支払期日、分割払いの計画" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/csv-light.jpg" alt="どの銀行の CSV でも取り込み：列は自動で推定され、確認は一度だけ" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
-                    <img src="../assets/OpenBankingHub/payment-light.jpg" alt="支払い：この支払いまたは支払先のカテゴリを変更するか、一時的な支出として扱う" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="../assets/OpenBankingHub/payment-light.jpg" alt="支払い：この支払いだけ、または支払先全体のカテゴリ変更、一時的な支出としての指定、いくつかへの分割" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/sort-light.jpg" alt="仕分け：未認識の支払先を金額の大きい順に" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/month-dark.jpg" alt="ダークモードの月表示" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/settings-light.jpg" alt="設定：銀行とその状態、明細書の追加、グループ、カテゴリ、通知、AI アシスタント、エクスポート" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
@@ -109,7 +109,9 @@
                 <h2>機能</h2>
                 <ul>
                     <li><strong>正直な支出：</strong> 自分の口座間の振替は除外し、返金はそのカテゴリの支出を減らし、車や不動産のような非常に大きな一時的支出は、月全体を埋もれさせないよう別に表示します。保留中のカード払いもその日のうちに数え、当座貸越をあなたのお金として数えることはありません。</li>
-                    <li><strong>これから出ていくお金と借入額：</strong> 進行中の月には、まだ支払っていない請求や、まだ明細書に載っていないカードの買い物など、これから出ていくお金と、そのあとに残る金額を表示します。グラフのゼロの線の下には、当座貸越とカードを合わせた各月末の借入額を示すので、借入が減らなかった「良い月」がひと目でわかります。</li>
+                    <li><strong>これから出ていくお金と借入額：</strong> 進行中の月には、まだ支払っていない請求や、まだ明細書に載っていないカードの買い物など、これから出ていくお金と、そのあとに残る金額を表示します。グラフのゼロの線の下には、当座貸越とカードを合わせた各月末の借入額を示すので、借入が減らなかった「良い月」がひと目でわかります。 残ったお金のうち前月の借入の返済に回った分は、余裕ではなく「返済済み」として描かれます。進行中の月には、いま借りている額と、これから出ていくお金を加えた額という現在の状況も表示します。</li>
+                    <li><strong>色分けされたカテゴリ：</strong> 各カテゴリは「食費」「住まいと請求」「交通」など 8 つの色グループのどれかに属し、毎月同じ色で表示されます。月画面には、お金の行き先を示す帯もあります。現金、人への送金、未分類のものは灰色のままで、どの色にも名前が添えられ、色覚の多様性に配慮した見分けやすさをライトとダークの両モードで確認しています。</li>
+                    <li><strong>支払いを分割：</strong> ATM で引き出していくつかの用途に使った現金や、食料品とランプを買った 1 枚のレシートを、それぞれのカテゴリと任意のメモ付きでいくつかに分けられます。メモはあなたのアプリの中だけに残ります。食事代を立て替えた相手が返してくれた分など、人から戻ってきたお金は、それが払った用途の支出から差し引けます。</li>
                     <li><strong>週ごとのまとめ：</strong> 週に一度、通知と月画面のカードで届きます。先週の支出をふだんの週と比べ、今月ここまでを先月の同じ日数と比べ、ふだんより大きく増えたカテゴリ、二重請求の疑いなど確認したほうがよい支払い、来週の支払い予定を示します。ルールと計算だけで、AI は使いません。</li>
                     <li><strong>給料日から給料日までの月：</strong> 月末に給料が入るなら、ひと月を給料日から次の給料日までにできます。給料と、それで払う家賃などが同じ月に入ります。</li>
                     <li><strong>サブスクリプションと請求：</strong> 自動で検出し、前回の請求からの変化、今月まだ支払う分、定期的な収入を示します。</li>
@@ -120,7 +122,7 @@
                     <li><strong>スマートフォンへの通知：</strong> 大きな支払い、残高不足、給与の遅れ、定期的な支払いの変更、期限切れ間近の銀行接続、止まったバックアップを知らせます。既定では、ロック画面に金額や支払先は表示されません。</li>
                     <li><strong>オフラインでも動作：</strong> 各画面はスマートフォンにコピーを保持し、Wi-Fi でもモバイルデータでも事前に保存します。サーバーにつながらないときや、ネットワークが応答しないときは、そのコピーからアプリが開き、保存日時をバナーで示します。14日より古いコピーは削除され、取り消された端末は自分のコピーを消去します。</li>
                     <li><strong>設計からプライベート：</strong> 銀行へのアクセスは読み取り専用、データはすべて自分のマシンの1つのディレクトリに、アプリはプライベートネットワーク内だけで動き、各スマートフォンは招待制で登録します。</li>
-                    <li><strong>情報を伏せた AI：</strong> MCP サーバーはデータベースを読み取り専用で開き、伏せたテーブルだけを読みます。漏えいスキャナーが、名前、IBAN、摘要が含まれないことをテストします。</li>
+                    <li><strong>情報を伏せた AI：</strong> MCP サーバーはデータベースを読み取り専用で開き、伏せたテーブルだけを読みます。漏えいスキャナーが、名前、IBAN、摘要が含まれないことをテストします。 アシスタントは借入額も見られるので、残ったお金を自由に使えるお金と取り違えません。</li>
                     <li><strong>銀行ごとの実際のクセに対応：</strong> Revolut のポケットとチャージ、ING Romania の摘要の形式、BRD の20件ずつのページ分け、同意は1つだけというルール、保留中のカード払い。</li>
                 </ul>
 

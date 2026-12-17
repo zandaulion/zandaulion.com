@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against open-banking-hub commit 68f68e2 (0.9.0, 2026-12-15). -->
+    <!-- Content checked against open-banking-hub commit 32b29a2 (0.10.0, 2026-12-17). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Open Banking Hub 是你自己银行账户的自托管只读视图：真实的每月支出、订阅和账单、每周摘要、私人手机应用，以及供 AI 助手使用的脱敏 MCP 服务器。">
@@ -80,18 +80,18 @@
                 <h2>图片集</h2>
                 <p>所有截图均为应用内置演示生成的虚构数据。在笔记本电脑上，应用会充分利用宽度：侧边栏、可以逐行查看的表格，以及在列表旁打开的付款或收款方。</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="../assets/OpenBankingHub/desktop-month.jpg" alt="笔记本电脑上的“月份”：数字和尚未到来的支出位于每月图表旁，每个月末的欠款显示在零线以下" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
-                    <img src="../assets/OpenBankingHub/desktop-activity.jpg" alt="笔记本电脑上的活动视图：付款以表格显示，选中的付款在侧边面板中打开" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
+                    <img src="../assets/OpenBankingHub/desktop-month.jpg" alt="笔记本电脑上的“月份”：数字、尚未到来的支出和当前状况，位于每月图表旁，每个月末的欠款显示在零线以下" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
+                    <img src="../assets/OpenBankingHub/desktop-activity.jpg" alt="笔记本电脑上的“活动”：带彩色类别的付款表格，选中的付款在侧边面板中打开" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                     <img src="../assets/OpenBankingHub/desktop-recurring.jpg" alt="笔记本电脑上的定期视图：图表旁是合计，收入旁是定期付款表格" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                     <img src="../assets/OpenBankingHub/desktop-accounts.jpg" alt="笔记本电脑上的“账户”：余额和每月净资产，旁边是一张信用卡和一个分组" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                 </div>
                 <div class="gallery-grid">
-                    <img src="../assets/OpenBankingHub/month-light.jpg" alt="月份：目前的支出、收入、剩余金额和尚未到来的支出，以及把欠款显示在零线以下的每月图表" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="../assets/OpenBankingHub/month-light.jpg" alt="月份：目前的支出、收入、剩余金额、尚未到来的支出和当前状况，以及把欠款显示在零线以下的每月图表" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/recurring-light.jpg" alt="定期：显示环比变化的定期付款，以及定期收入" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/accounts-light.jpg" alt="账户：余额和每月净资产、根据账单添加的信用卡，以及分组中孩子的账户" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/card-light.jpg" alt="根据账单添加的信用卡：欠款、额度、还款日和分期计划" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/csv-light.jpg" alt="从任意银行导入 CSV：自动推断各列，只需确认一次" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
-                    <img src="../assets/OpenBankingHub/payment-light.jpg" alt="一笔付款：为这笔付款或该收款方更改类别，或将其标记为一次性支出" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="../assets/OpenBankingHub/payment-light.jpg" alt="一笔付款：为这笔付款或该收款方更改类别、标记为一次性支出，或拆分成几部分" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/sort-light.jpg" alt="整理：未识别的收款方，金额大的在前" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/month-dark.jpg" alt="深色模式下的月视图" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/settings-light.jpg" alt="设置：银行及其状态、添加账单、分组、类别、通知、AI 助手和导出" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
@@ -109,7 +109,9 @@
                 <h2>功能</h2>
                 <ul>
                     <li><strong>如实的支出：</strong> 你自己账户之间的转账不计入，退款会减少其所属类别的支出，而汽车或房产等非常大的一次性支出会单独显示，不会淹没整个月。尚未结算的刷卡付款当天就会计入，透支额度绝不会被算作你的钱。</li>
-                    <li><strong>尚未到来的支出和欠款：</strong> 进行中的月份会显示尚未到来的支出，包括尚未支付的账单和还没出现在账单上的刷卡消费，以及扣除后还剩多少。图表零线以下是每个月末的欠款，透支和信用卡合计，所以没有减少欠款的“好月份”一目了然。</li>
+                    <li><strong>尚未到来的支出和欠款：</strong> 进行中的月份会显示尚未到来的支出，包括尚未支付的账单和还没出现在账单上的刷卡消费，以及扣除后还剩多少。图表零线以下是每个月末的欠款，透支和信用卡合计，所以没有减少欠款的“好月份”一目了然。 剩余金额中用于还清上月欠款的部分会显示为“已还债务”，而不是可用余钱；进行中的月份还会显示当前状况：你现在欠多少，以及加上尚未到来的支出后欠多少。</li>
+                    <li><strong>彩色类别：</strong> 每个类别属于八个颜色组之一，例如餐饮、住房与账单、交通，每个月都保持同一种颜色，“月份”页上还有一条色带显示钱花到了哪里。现金、转给个人的款项和尚未分类的内容保持灰色，每种颜色旁边都标有名称，并已在浅色和深色模式下检查过色盲用户能否区分。</li>
+                    <li><strong>拆分付款：</strong> 从 ATM 取出后花在几件事上的现金，或者同一张小票上的食品和一盏台灯，都可以拆分成几部分，每部分有自己的类别和一条可选备注，备注只保留在你的应用中。别人还给你的钱，例如你垫付的一顿饭中他的那份，可以抵扣它当初支付的那项支出。</li>
                     <li><strong>每周摘要：</strong> 每周一次，通过通知和“月份”页上的卡片呈现：上周与你平常一周的对比、本月至今与上月同期的对比、明显高于平常的类别、值得一看的付款（例如可能被扣了两次的款项），以及下周到期的付款。只用规则和计算，不用 AI。</li>
                     <li><strong>从发薪日到发薪日的月份：</strong> 如果你在月底领工资，可以让一个月从这次发薪持续到下次发薪，这样工资和它要支付的房租等开销就落在同一个月里。</li>
                     <li><strong>订阅和账单：</strong> 自动识别，并显示与上一期账单相比的变化、本月尚未支付的部分以及你的定期收入。</li>
@@ -120,7 +122,7 @@
                     <li><strong>手机提醒：</strong> 大额付款、余额不足、工资迟到、定期付款发生变化、银行连接即将到期，或备份已停止。默认情况下，锁屏通知不会显示金额或收款方。</li>
                     <li><strong>离线可用：</strong> 每个界面都会在手机上保留一份副本，可通过 Wi-Fi 或移动数据提前保存。连不上服务器或网络卡住时，应用会从这份副本打开，并用横幅注明保存时间。超过 14 天的副本会被删除，被撤销的手机会清除自己的副本。</li>
                     <li><strong>从设计上保护隐私：</strong> 对银行只读访问，所有数据都在你机器上的一个目录中，应用只在你的私有网络内运行，每部手机都需凭邀请注册。</li>
-                    <li><strong>脱敏视图下的 AI：</strong> MCP 服务器以只读方式打开数据库，且只读取脱敏后的表，另有泄露扫描器测试姓名、IBAN 和付款附言不会被包含进去。</li>
+                    <li><strong>脱敏视图下的 AI：</strong> MCP 服务器以只读方式打开数据库，且只读取脱敏后的表，另有泄露扫描器测试姓名、IBAN 和付款附言不会被包含进去。 AI 助手也能看到欠款，所以不会把剩余的钱误当成可以随意花的钱。</li>
                     <li><strong>处理真实的银行差异：</strong> Revolut 的子账户和充值、ING Romania 的附言格式，以及 BRD 每页 20 笔交易、只允许一个授权的规则和被冻结的刷卡付款。</li>
                 </ul>
 
