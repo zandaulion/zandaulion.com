@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko-KR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against open-banking-hub commit 32b29a2 (0.10.0, 2026-12-17). -->
+    <!-- Content checked against open-banking-hub commit 9fa1562 (0.11.0, 2026-12-18). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Open Banking Hub는 내 은행 계좌를 직접 호스팅해 읽기 전용으로 보여 줍니다. 정직한 월별 지출, 구독과 청구서, 주간 요약, 개인 휴대폰 앱, AI 어시스턴트를 위한 가려진 MCP 서버를 갖추고 있습니다.">
@@ -92,6 +92,7 @@
                     <img src="../assets/OpenBankingHub/card-light.jpg" alt="명세서로 추가한 신용카드: 갚을 금액, 한도, 결제일, 할부 계획" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/csv-light.jpg" alt="어떤 은행의 CSV든 가져오기: 열을 자동으로 추측하고 한 번만 확인합니다" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/payment-light.jpg" alt="결제: 이 결제나 받는 사람 전체의 카테고리 바꾸기, 일회성으로 표시하기, 또는 여러 부분으로 나누기" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="../assets/OpenBankingHub/trips-light.jpg" alt="여행: 주말 나들이에 모두 얼마가 들었는지, 카테고리별로 결제 내역과 함께" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/sort-light.jpg" alt="분류: 알 수 없는 수취인, 금액이 큰 순서" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/month-dark.jpg" alt="어두운 모드의 월 화면" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="../assets/OpenBankingHub/settings-light.jpg" alt="설정: 은행과 그 상태, 명세서 추가, 그룹, 카테고리, 알림, AI 어시스턴트, 내보내기" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
@@ -109,9 +110,10 @@
                 <h2>기능</h2>
                 <ul>
                     <li><strong>정직한 지출:</strong> 내 계좌 간 이체는 제외하고, 환불은 해당 카테고리 지출을 줄이며, 자동차나 부동산처럼 아주 큰 일회성 지출은 한 달을 덮지 않도록 따로 보여 줍니다. 아직 처리 중인 카드 결제도 당일에 반영하며, 마이너스 통장 한도는 절대 내 돈으로 세지 않습니다.</li>
-                    <li><strong>앞으로 나갈 돈과 갚을 돈:</strong> 진행 중인 달에는 아직 낼 청구서와 아직 명세서에 오르지 않은 카드 구매 등 앞으로 나갈 돈과 그 뒤에 남을 금액을 보여 줍니다. 차트의 0선 아래에는 마이너스 통장과 카드를 합친 각 월말의 빚이 표시되므로, 빚을 줄이지 못한 ‘좋은 달’이 한눈에 보입니다. 남은 돈 가운데 지난달 빚을 갚는 데 쓴 부분은 여윳돈이 아니라 갚은 빚으로 그려지며, 진행 중인 달에는 지금 갚아야 할 돈과 앞으로 나갈 돈까지 더한 금액으로 현재 상황을 보여 줍니다.</li>
+                    <li><strong>앞으로 나갈 돈과 갚을 돈:</strong> 진행 중인 달에는 아직 낼 청구서와 아직 명세서에 오르지 않은 카드 구매 등 앞으로 나갈 돈과 그 뒤에 남을 금액을 보여 줍니다. 차트의 0선 아래에는 마이너스 통장과 카드를 합친 각 월말의 빚이 표시되므로, 빚을 줄이지 못한 ‘좋은 달’이 한눈에 보입니다. 남은 돈 가운데 지난달 빚을 갚는 데 쓴 부분은 여윳돈이 아니라 갚은 빚으로 그려지며, 진행 중인 달에는 지금 갚아야 할 돈과 앞으로 나갈 돈까지 더한 금액으로 현재 상황을 보여 줍니다. 빚이 남아 있는 동안 남은 돈은 초록색이 아니라, 아직 빚에 쓰지 않은 돈으로 회색으로 표시됩니다.</li>
                     <li><strong>색으로 구분된 카테고리:</strong> 각 카테고리는 식비, 집과 청구서, 교통 등 여덟 개의 색 그룹 중 하나에 속하고 매달 같은 색을 유지하며, 월 화면의 띠가 돈이 어디로 갔는지 보여 줍니다. 현금, 사람에게 보낸 돈, 아직 분류되지 않은 것은 회색으로 남고, 모든 색 옆에는 이름이 함께 있으며, 색은 라이트와 다크 모드에서 색각 이상이 있는 사람도 구분할 수 있는지 확인했습니다.</li>
                     <li><strong>결제 나누기:</strong> ATM에서 뽑아 여러 곳에 쓴 현금이나, 장보기와 램프를 함께 산 영수증 한 장을 여러 부분으로 나눌 수 있으며, 부분마다 카테고리와 앱 안에만 남는 선택 메모를 달 수 있습니다. 내가 낸 식사비의 몫처럼 누군가가 돌려준 돈은 그 돈이 쓰인 항목에서 차감할 수 있습니다.</li>
+                    <li><strong>여행:</strong> 당일치기 나들이나 휴가에 날짜와 이름을 붙이면 카테고리와 상관없이 모두 얼마가 들었는지 볼 수 있습니다. 그 기간에 낸 모든 결제가 포함되며, 정기 결제와 내 계좌 간 이체만 빠집니다. 몇 주 전에 낸 예약은 그 결제에서 추가할 수 있습니다. 월 화면은 진행 중인 여행과 다가오는 여행을 이미 미리 낸 금액과 함께 보여 줍니다.</li>
                     <li><strong>주간 요약:</strong> 일주일에 한 번, 알림과 월 화면의 카드로 받습니다. 지난주를 평소 한 주와 비교하고, 이번 달 지금까지를 지난달 같은 날짜까지와 비교하며, 평소보다 크게 늘어난 카테고리, 이중 청구가 의심되는 결제처럼 살펴볼 만한 결제, 다음 주에 낼 돈을 알려 줍니다. 규칙과 계산만 쓰고 AI는 쓰지 않습니다.</li>
                     <li><strong>월급날부터 월급날까지의 한 달:</strong> 월말에 월급을 받는다면 한 달을 한 월급부터 다음 월급까지로 정할 수 있어, 월급과 그것으로 내는 월세 같은 돈이 같은 달에 들어갑니다.</li>
                     <li><strong>구독과 청구서:</strong> 자동으로 감지하며, 이전 청구서 대비 변화, 이번 달에 아직 남은 결제, 정기 수입을 함께 보여 줍니다.</li>
@@ -122,7 +124,7 @@
                     <li><strong>휴대폰 알림:</strong> 큰 결제, 낮은 잔액, 늦어진 급여, 바뀐 정기 결제, 곧 만료되는 은행 연결, 멈춘 백업을 알려 줍니다. 기본적으로 잠금 화면 알림에는 금액이나 수취인이 표시되지 않습니다.</li>
                     <li><strong>오프라인 작동:</strong> 각 화면은 휴대폰에 사본을 보관하며, Wi-Fi나 모바일 데이터로 미리 채워 둡니다. 서버에 연결할 수 없거나 네트워크가 멈추면 앱은 그 사본으로 열리고, 언제 저장했는지 배너로 알려 줍니다. 14일이 지난 사본은 삭제되고, 취소된 휴대폰은 자신의 사본을 지웁니다.</li>
                     <li><strong>설계부터 비공개:</strong> 은행 접근은 읽기 전용이고, 모든 데이터는 내 컴퓨터의 한 디렉터리에 있으며, 앱은 내 사설 네트워크에서만 작동하고, 휴대폰은 초대로만 등록합니다.</li>
-                    <li><strong>가려진 화면의 AI:</strong> MCP 서버는 데이터베이스를 읽기 전용으로 열고 가려진 테이블만 읽으며, 유출 검사기가 이름, IBAN, 결제 메모가 빠져 있는지 테스트합니다. 어시스턴트는 빚도 볼 수 있어서, 남은 돈을 쓸 수 있는 돈으로 착각하지 않습니다.</li>
+                    <li><strong>가려진 화면의 AI:</strong> MCP 서버는 데이터베이스를 읽기 전용으로 열고 가려진 테이블만 읽으며, 유출 검사기가 이름, IBAN, 결제 메모가 빠져 있는지 테스트합니다. 어시스턴트는 빚도 볼 수 있어서, 남은 돈을 쓸 수 있는 돈으로 착각하지 않습니다. 여행은 날짜와 합계로만 전달되며, 이름은 절대 전달되지 않습니다.</li>
                     <li><strong>실제 은행별 특성 처리:</strong> Revolut의 포켓과 충전, ING Romania의 메모 형식, BRD의 20건 단위 페이지, 동의 하나 규칙, 승인 대기 중인 카드 결제.</li>
                 </ul>
 
