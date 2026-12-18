@@ -19,7 +19,6 @@
       "assets/PaleBlueDot/Screenshot_20260501_090925.png",
       "assets/Kerfspan/cut_style_03_radial_cuts.png",
       "assets/Kerfspan/cut_style_01_slats.png",
-      "assets/BankDWHStudio/08-mobile-transactions-phone.png",
       "assets/Plate/bitey-hero.png",
       "assets/Kerfspan/feature_graphic.jpg",
       "assets/PaleBlueDot/feature-graphic.png",
@@ -32,6 +31,7 @@
       "assets/Sankey/feature_graphic.jpg",
       "assets/Miscare/hero.jpg",
       "assets/OpenBankingHub/card.jpg",
+      "assets/OpenBankingHub/month-light.jpg",
       "assets/RemarkableWallDashboard/card.jpg",
       "assets/Pandar/card.jpg",
       "assets/GravityWarp/workshop-hero.png",
@@ -192,34 +192,6 @@
           "height": 512,
           "bytes": 72450,
           "sha256": "ce9c8074ecf70e674b9205e77edfa4d5c6211c42cfcc736305b3579c4f30b6c6"
-        }
-      ]
-    },
-    "assets/BankDWHStudio/08-mobile-transactions-phone.png": {
-      "sha256": "1c18a997acfaaf353dd2f7fd9a7f7305441452fd259c80eadffd5c33edee4c2c",
-      "width": 780,
-      "height": 4556,
-      "variants": [
-        {
-          "path": "assets/optimized/bankdwhstudio-08-mobile-transactions-phone-e77e8dc4-320.webp",
-          "width": 320,
-          "height": 1869,
-          "bytes": 56012,
-          "sha256": "48dc8c19eb78a83c36bb1a7361372a323ef6bcb8d4e18f912bb585a348647578"
-        },
-        {
-          "path": "assets/optimized/bankdwhstudio-08-mobile-transactions-phone-e77e8dc4-640.webp",
-          "width": 640,
-          "height": 3738,
-          "bytes": 148788,
-          "sha256": "a5acf562db8b1a1a4726c8365caf87851c639880e9765b1873dcfc7054a1b3e5"
-        },
-        {
-          "path": "assets/optimized/bankdwhstudio-08-mobile-transactions-phone-e77e8dc4-780.webp",
-          "width": 780,
-          "height": 4556,
-          "bytes": 183560,
-          "sha256": "db5c8db473745c0f6c3ad3ebd741d3f7033a89fad6f1d2e9480982524c4390ed"
         }
       ]
     },
@@ -640,6 +612,34 @@
           "height": 720,
           "bytes": 65660,
           "sha256": "155dbcb0e750691b9e1fc7322c8f6a297255d09efb15d2d0e118a822021efacb"
+        }
+      ]
+    },
+    "assets/OpenBankingHub/month-light.jpg": {
+      "sha256": "9fa04b4a697bf4d9d3693407b9ee820794becd3dd4872e654201ba1ea8ac1c24",
+      "width": 824,
+      "height": 1830,
+      "variants": [
+        {
+          "path": "assets/optimized/openbankinghub-month-light-d356d5bd-320.webp",
+          "width": 320,
+          "height": 711,
+          "bytes": 29202,
+          "sha256": "c4e52e6ba7ca6c2c2caf82dac1754c8f580a8f0785689ceeb119eb67537f3db0"
+        },
+        {
+          "path": "assets/optimized/openbankinghub-month-light-d356d5bd-640.webp",
+          "width": 640,
+          "height": 1421,
+          "bytes": 70080,
+          "sha256": "6ddfc8f4d4d75c737b35ffd8d21a2cdd1da27f956fe22ccd929c67d4993eb445"
+        },
+        {
+          "path": "assets/optimized/openbankinghub-month-light-d356d5bd-824.webp",
+          "width": 824,
+          "height": 1830,
+          "bytes": 98932,
+          "sha256": "d660b7659c5e33d5c3fed0b25b97603f0ee0daa4d1a3ad3f8801651983810a2d"
         }
       ]
     },
