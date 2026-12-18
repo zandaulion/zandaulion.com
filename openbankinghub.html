@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US" data-theme="light">
 <head>
-    <!-- Content checked against open-banking-hub commit 68f68e2 (0.9.0, 2026-12-15). -->
+    <!-- Content checked against open-banking-hub commit 32b29a2 (0.10.0, 2026-12-17). -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Open Banking Hub is a self-hosted, read-only view of your own bank accounts: honest monthly spending, subscriptions and bills, a weekly summary, a private phone app, and a redacted MCP server for AI assistants.">
@@ -80,18 +80,18 @@
                 <h2>Gallery</h2>
                 <p>All screenshots show made-up data from the app&rsquo;s built-in demo. On a laptop, the app uses the width: a sidebar, tables you can work down, and a payment or payee opening beside the list.</p>
                 <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); margin-bottom: 24px;">
-                    <img src="assets/OpenBankingHub/desktop-month.jpg" alt="Month on a laptop: the figures and what is still to come beside a chart of every month, with what was owed at each month end below zero" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
-                    <img src="assets/OpenBankingHub/desktop-activity.jpg" alt="Activity on a laptop: payments as a table, with the selected payment open in a side panel" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
+                    <img src="assets/OpenBankingHub/desktop-month.jpg" alt="Month on a laptop: the figures, what is still to come and where you stand, beside a chart of every month with what was owed at each month end below zero" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
+                    <img src="assets/OpenBankingHub/desktop-activity.jpg" alt="Activity on a laptop: payments as a table with colour-coded categories, and the selected payment open in a side panel" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                     <img src="assets/OpenBankingHub/desktop-recurring.jpg" alt="Recurring on a laptop: the totals beside the chart, and regular payments as a table beside the income" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                     <img src="assets/OpenBankingHub/desktop-accounts.jpg" alt="Accounts on a laptop: balances and net worth by month beside a credit card and a group" class="gallery-img" loading="lazy" decoding="async" width="1440" height="900">
                 </div>
                 <div class="gallery-grid">
-                    <img src="assets/OpenBankingHub/month-light.jpg" alt="Month: spending so far, income, what is left and what is still to come, and a chart of every month with what was owed below zero" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="assets/OpenBankingHub/month-light.jpg" alt="Month: spending so far, income, what is left, what is still to come and where you stand, and a chart of every month with what was owed below zero" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/recurring-light.jpg" alt="Recurring: regular payments with their month-over-month change, and regular income" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/accounts-light.jpg" alt="Accounts: balances and net worth by month, a credit card from its statements, and a child&rsquo;s account in a group" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/card-light.jpg" alt="A credit card added from its statements: what is owed, the limit, the due date and instalment plans" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/csv-light.jpg" alt="Importing a CSV from any bank: the columns are guessed and confirmed once" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
-                    <img src="assets/OpenBankingHub/payment-light.jpg" alt="A payment: change its category for this payment or for the payee, or mark it as a one-off" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
+                    <img src="assets/OpenBankingHub/payment-light.jpg" alt="A payment: change its category for this payment or for the payee, mark it as a one-off, or split it into parts" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/sort-light.jpg" alt="Sort: unrecognised payees, biggest first" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/month-dark.jpg" alt="The month in dark mode" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
                     <img src="assets/OpenBankingHub/settings-light.jpg" alt="Settings: banks and their health, adding statements, groups, categories, notifications, the AI assistant and export" class="gallery-img" loading="lazy" decoding="async" width="824" height="1830">
@@ -109,7 +109,9 @@
                 <h2>Features</h2>
                 <ul>
                     <li><strong>Honest spending:</strong> Transfers between your own accounts are left out, refunds reduce their category, and very large one-offs, such as a car or a property, are shown apart instead of swamping the month. Card payments still pending count the same day, and an overdraft is never counted as your money.</li>
-                    <li><strong>Still to come, and what you owe:</strong> The month in progress shows what is still to come, bills still due and card purchases not on a statement yet, and what is left after it. Below the chart&rsquo;s zero line is what you owed at each month end, overdraft and cards together, so a good month that did not reduce your debt is plain to see.</li>
+                    <li><strong>Still to come, and what you owe:</strong> The month in progress shows what is still to come, bills still due and card purchases not on a statement yet, and what is left after it. Below the chart&rsquo;s zero line is what you owed at each month end, overdraft and cards together, so a good month that did not reduce your debt is plain to see. Money left over that paid down the month before&rsquo;s debt is drawn as paid off, not as spare, and the month in progress says where you stand: what you owe now, and with what is still to come.</li>
+                    <li><strong>Colour-coded categories:</strong> Each category belongs to one of eight colour groups, such as Food, Home &amp; bills or Getting around, and keeps its colour every month, with a strip on Month showing where the money went. Cash, transfers to people and anything unsorted stay grey, every colour sits beside its name, and the colours were checked for colour-blind readers in light and dark mode.</li>
+                    <li><strong>Split a payment:</strong> Cash from an ATM spent on several things, or one shop receipt for groceries and a lamp, can be split into parts, each with its own category and an optional note that stays in your app. Money a person pays back, such as a share of a meal you paid for, can count against what it paid for.</li>
                     <li><strong>A weekly summary:</strong> Once a week, a notification and a card on Month: last week against your usual week, the month so far against the same days of last month, categories well above usual, payments worth a look, such as one perhaps charged twice, and what is due in the coming week. Rules and arithmetic, no AI.</li>
                     <li><strong>Months from payday to payday:</strong> If you are paid at the end of the month, a month can run from one salary to the next, so the salary and what it pays for, such as the rent, fall in the same month.</li>
                     <li><strong>Subscriptions and bills:</strong> Detected automatically, with the change from the previous bill, what is still due this month, and your regular income.</li>
@@ -120,7 +122,7 @@
                     <li><strong>Alerts on your phone:</strong> A large payment, a low balance, a late salary, a changed regular payment, a bank connection about to expire, or a backup that stopped. By default, notifications show no amounts or payees on the lock screen.</li>
                     <li><strong>Works offline:</strong> Every screen keeps a copy on the phone, filled ahead of time on Wi-Fi or mobile data. When the server cannot be reached, or a network hangs, the app opens from that copy with a banner saying when it was saved. Copies older than 14 days are deleted, and a revoked phone wipes its copy.</li>
                     <li><strong>Private by design:</strong> Read-only bank access, all data in one directory on your machine, the app only on your private network, and each phone registered by invitation.</li>
-                    <li><strong>AI with a redacted view:</strong> The MCP server opens the database read-only and reads only the redacted tables, and a leak scanner tests that names, IBANs, and descriptions stay out.</li>
+                    <li><strong>AI with a redacted view:</strong> The MCP server opens the database read-only and reads only the redacted tables, and a leak scanner tests that names, IBANs, and descriptions stay out. The assistant also sees what is owed, so it does not mistake money left over for money to spare.</li>
                     <li><strong>Real bank quirks handled:</strong> Revolut pockets and top-ups, ING Romania&rsquo;s description format, and BRD&rsquo;s 20-transaction pages, one-consent rule, and blocked card payments.</li>
                 </ul>
 
