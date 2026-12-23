@@ -644,7 +644,7 @@
       ]
     },
     "assets/RemarkableWallDashboard/card.jpg": {
-      "sha256": "24af0d3e01e4108517f1dd41410e38bcfbf03fa4f4836df078d13f2ef334c81d",
+      "sha256": "b9481a33c73b44539c5c3b9406fba3535ec09cddc31f34187a659ff51cde5cff",
       "width": 1600,
       "height": 900,
       "variants": [
@@ -652,29 +652,29 @@
           "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-320.webp",
           "width": 320,
           "height": 180,
-          "bytes": 6406,
-          "sha256": "979623743640ccdcfe6397f1999934281e8bee780ff688755e82a81011e16cb3"
+          "bytes": 6402,
+          "sha256": "dfe919f2c6c795bd0daaa24c5d7966d9eef135f5a2684102cc7da95cadaf0553"
         },
         {
           "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-640.webp",
           "width": 640,
           "height": 360,
-          "bytes": 16744,
-          "sha256": "265fefa77d3165b3668035c2a639cf79628cf69aed22a7ed5f95ec887ff60ce4"
+          "bytes": 16966,
+          "sha256": "83b5255950aa843ef0431b09d069a8b6aa09ae155bf380428f0515fb0bd1a185"
         },
         {
           "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-960.webp",
           "width": 960,
           "height": 540,
-          "bytes": 28740,
-          "sha256": "e020009938fa803aaaa2f03aa8393f1ca2360ac48da22e2c4f3a3a393e8c3cc3"
+          "bytes": 29170,
+          "sha256": "42d2b4fc72abb96b6e26e31f88957efb5e2829440003e21a2fdbc8327f7765b8"
         },
         {
           "path": "assets/optimized/remarkablewalldashboard-card-ac821a83-1280.webp",
           "width": 1280,
           "height": 720,
-          "bytes": 41286,
-          "sha256": "1ce99c7ea3f529d88abbcb245a39e913b5762e9c92f8d6f9075e96a145e7eabe"
+          "bytes": 41262,
+          "sha256": "d9dfd4bed1de779934e3b437b1a679ac2d55281f6efa7c8eeb7c13e3916d3887"
         }
       ]
     },
