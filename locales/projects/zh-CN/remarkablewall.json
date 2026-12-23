@@ -22,7 +22,7 @@
   "Home:": "家中：",
   "The indoor temperature, the thermostat’s target, and a 48-hour chart with the heating periods marked, from the Thermostat Monitor app.": "室内温度、温控器的目标温度，以及标出供暖时段的 48 小时图表，数据来自 Thermostat Monitor 应用。",
   "What to wear:": "穿什么：",
-  "A one-line suggestion with pictograms for a jacket, boots, a hat, gloves or an umbrella, based on the feels-like temperature, wind, rain, snow and UV over the coming hours.": "根据未来几小时的体感温度、风、雨、雪和紫外线，给出一行建议，并配有夹克、靴子、帽子、手套或雨伞的图标。",
+  "A one-line suggestion with up to five pictograms, most important first, such as a coat, a sweater, a hat, an umbrella or a scarf, based on the feels-like temperature, wind, snow and UV over the next 4 hours. Rain is judged over the next 10 hours, and a clearly colder evening adds a reminder.": "根据未来 4 小时的体感温度、风、雪和紫外线，给出一行建议，并按重要程度排列最多五个图标，例如外套、毛衣、帽子、雨伞或围巾。降雨按未来 10 小时判断；如果晚上明显更冷，还会加上一条提醒。",
   "Agenda:": "日程：",
   "The next three days from any iCal calendar, including Google Calendar’s secret address. Private events show only as busy.": "显示任意 iCal 日历未来三天的日程，包括 Google Calendar 的私密地址。私人活动只显示为“忙碌”。",
   "Forecast and other places:": "预报和其他地点：",

@@ -22,7 +22,7 @@
   "Home:": "المنزل:",
   "The indoor temperature, the thermostat’s target, and a 48-hour chart with the heating periods marked, from the Thermostat Monitor app.": "درجة الحرارة في الداخل، والدرجة المستهدفة للترموستات، ورسم بياني لـ 48 ساعة تظهر عليه فترات التدفئة، من تطبيق Thermostat Monitor.",
   "What to wear:": "ماذا ترتدي:",
-  "A one-line suggestion with pictograms for a jacket, boots, a hat, gloves or an umbrella, based on the feels-like temperature, wind, rain, snow and UV over the coming hours.": "اقتراح في سطر واحد مع رموز لسترة أو حذاء طويل أو قبعة أو قفازات أو مظلة، بحسب الحرارة المحسوسة والرياح والمطر والثلج والأشعة فوق البنفسجية في الساعات القادمة.",
+  "A one-line suggestion with up to five pictograms, most important first, such as a coat, a sweater, a hat, an umbrella or a scarf, based on the feels-like temperature, wind, snow and UV over the next 4 hours. Rain is judged over the next 10 hours, and a clearly colder evening adds a reminder.": "اقتراح في سطر واحد مع ما يصل إلى خمسة رموز، الأهم أولًا، مثل معطف أو كنزة أو قبعة أو مظلة أو وشاح، بحسب الحرارة المحسوسة والرياح والثلج والأشعة فوق البنفسجية في الساعات الأربع القادمة. ويُقدَّر المطر على الساعات العشر القادمة، وتضيف أمسية أبرد بوضوح تذكيرًا.",
   "Agenda:": "المواعيد:",
   "The next three days from any iCal calendar, including Google Calendar’s secret address. Private events show only as busy.": "الأيام الثلاثة القادمة من أي تقويم iCal، بما في ذلك العنوان السري لـ Google Calendar. تظهر المواعيد الخاصة على أنها «مشغول» فقط.",
   "Forecast and other places:": "التوقعات وأماكن أخرى:",

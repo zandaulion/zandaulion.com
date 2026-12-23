@@ -22,7 +22,7 @@
   "Home:": "집:",
   "The indoor temperature, the thermostat’s target, and a 48-hour chart with the heating periods marked, from the Thermostat Monitor app.": "실내 온도, 온도 조절기의 목표 온도, 난방 시간이 표시된 48시간 그래프. 데이터는 Thermostat Monitor 앱에서 가져옵니다.",
   "What to wear:": "무엇을 입을까:",
-  "A one-line suggestion with pictograms for a jacket, boots, a hat, gloves or an umbrella, based on the feels-like temperature, wind, rain, snow and UV over the coming hours.": "앞으로 몇 시간의 체감 온도, 바람, 비, 눈, 자외선을 바탕으로 재킷, 부츠, 모자, 장갑, 우산 픽토그램과 함께 한 줄 조언을 보여 줍니다.",
+  "A one-line suggestion with up to five pictograms, most important first, such as a coat, a sweater, a hat, an umbrella or a scarf, based on the feels-like temperature, wind, snow and UV over the next 4 hours. Rain is judged over the next 10 hours, and a clearly colder evening adds a reminder.": "앞으로 4시간의 체감 온도, 바람, 눈, 자외선을 바탕으로 외투, 스웨터, 모자, 우산, 목도리 같은 픽토그램을 중요한 순서대로 최대 다섯 개까지 붙인 한 줄 조언을 보여 줍니다. 비는 앞으로 10시간을 기준으로 판단하며, 저녁이 확연히 추워지면 알림이 추가됩니다.",
   "Agenda:": "일정:",
   "The next three days from any iCal calendar, including Google Calendar’s secret address. Private events show only as busy.": "Google Calendar의 비공개 주소를 포함해 모든 iCal 캘린더에서 앞으로 사흘의 일정을 보여 줍니다. 비공개 일정은 ‘바쁨’으로만 표시됩니다.",
   "Forecast and other places:": "예보와 다른 장소:",

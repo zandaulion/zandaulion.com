@@ -22,7 +22,7 @@
   "Home:": "家：",
   "The indoor temperature, the thermostat’s target, and a 48-hour chart with the heating periods marked, from the Thermostat Monitor app.": "室温、サーモスタットの設定温度、暖房の時間帯を示した 48 時間グラフ。データは Thermostat Monitor アプリから。",
   "What to wear:": "何を着るか：",
-  "A one-line suggestion with pictograms for a jacket, boots, a hat, gloves or an umbrella, based on the feels-like temperature, wind, rain, snow and UV over the coming hours.": "これからの数時間の体感温度、風、雨、雪、紫外線をもとに、ジャケット、ブーツ、帽子、手袋、傘のピクトグラム付きで一行のアドバイスを表示します。",
+  "A one-line suggestion with up to five pictograms, most important first, such as a coat, a sweater, a hat, an umbrella or a scarf, based on the feels-like temperature, wind, snow and UV over the next 4 hours. Rain is judged over the next 10 hours, and a clearly colder evening adds a reminder.": "これからの 4 時間の体感温度、風、雪、紫外線をもとに、上着、セーター、帽子、傘、マフラーなど最大 5 つのピクトグラムを重要な順に並べ、一行のアドバイスを表示します。雨は今後 10 時間で判断し、夜にはっきり冷え込むときはリマインダーが加わります。",
   "Agenda:": "予定：",
   "The next three days from any iCal calendar, including Google Calendar’s secret address. Private events show only as busy.": "iCal カレンダー（Google Calendar の非公開アドレスも可）から今後 3 日間を表示します。非公開の予定は「予定あり」とだけ表示されます。",
   "Forecast and other places:": "予報とほかの場所：",

@@ -22,7 +22,7 @@
   "Home:": "Вдома:",
   "The indoor temperature, the thermostat’s target, and a 48-hour chart with the heating periods marked, from the Thermostat Monitor app.": "Температура в приміщенні, цільова температура термостата й графік за 48 годин із позначеними періодами опалення, із застосунку Thermostat Monitor.",
   "What to wear:": "Що вдягнути:",
-  "A one-line suggestion with pictograms for a jacket, boots, a hat, gloves or an umbrella, based on the feels-like temperature, wind, rain, snow and UV over the coming hours.": "Порада в один рядок із піктограмами куртки, чобіт, шапки, рукавичок чи парасольки — залежно від відчутної температури, вітру, дощу, снігу й ультрафіолету в найближчі години.",
+  "A one-line suggestion with up to five pictograms, most important first, such as a coat, a sweater, a hat, an umbrella or a scarf, based on the feels-like temperature, wind, snow and UV over the next 4 hours. Rain is judged over the next 10 hours, and a clearly colder evening adds a reminder.": "Порада в один рядок із щонайбільше п’ятьма піктограмами, найважливіші першими, як-от куртка, светр, шапка, парасолька чи шарф, залежно від відчутної температури, вітру, снігу й ультрафіолету в найближчі 4 години. Дощ оцінюється на найближчі 10 годин, а помітно холодніший вечір додає нагадування.",
   "Agenda:": "Розклад:",
   "The next three days from any iCal calendar, including Google Calendar’s secret address. Private events show only as busy.": "Наступні три дні з будь-якого календаря iCal, зокрема за секретною адресою Google Calendar. Приватні події показано лише як «зайнято».",
   "Forecast and other places:": "Прогноз та інші місця:",
