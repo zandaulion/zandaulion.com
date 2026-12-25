@@ -266,7 +266,7 @@
       ]
     },
     "assets/PaleBlueDot/feature-graphic.png": {
-      "sha256": "dea8edc54c0fc0dfc018ad09df2b591a2e30b1c14bc296a816ee708b5bff2c12",
+      "sha256": "88da1f35bab4fc1ef450f3b940602452faee51579102d9df8813892888ac895a",
       "width": 1024,
       "height": 500,
       "variants": [
@@ -274,29 +274,29 @@
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-320.webp",
           "width": 320,
           "height": 156,
-          "bytes": 7958,
-          "sha256": "eec995d39a51c6ce10e1f256ed295c0580497a210f4ee8c32cb12828af07979a"
+          "bytes": 7848,
+          "sha256": "562a0935ff2bc1031e97c25ec3cfcc369b491476402bc23aecf8257bbf78365c"
         },
         {
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-640.webp",
           "width": 640,
           "height": 312,
-          "bytes": 21844,
-          "sha256": "8991148e68748ef705610fb6137cafc87b81fca5a5d265fbb3221550609fae80"
+          "bytes": 21324,
+          "sha256": "a185ed029cb095f4d8da1cbca305b6065f98741dc75314d32f01b819f5513f7c"
         },
         {
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-960.webp",
           "width": 960,
           "height": 469,
-          "bytes": 37980,
-          "sha256": "032b67675f11a91afdca1328e6a65f300bd1f63533dc3540cbb4807d498513f8"
+          "bytes": 36980,
+          "sha256": "c360dd881824e4377a65c31ca334e04cfe6224e54931462088da8be1a2b7460a"
         },
         {
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-1024.webp",
           "width": 1024,
           "height": 500,
-          "bytes": 42124,
-          "sha256": "6573ddd2704e031f4ce24081ac72c6d0c37be3761b02319218ecaa84d6101d1c"
+          "bytes": 41058,
+          "sha256": "ed44c01be43d61458d1541b89055a35433e8aea193e8cb682935ac7a89c4041c"
         }
       ]
     },
