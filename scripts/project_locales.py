@@ -85,7 +85,7 @@ class ProjectTranslator(HTMLParser):
                 value = self.lang
             elif key in ('alt', 'title', 'aria-label', 'placeholder') or (tag == 'meta' and values.get('name') == 'description' and key == 'content'):
                 value = self.translate(value)
-            elif key in ('href', 'src') and value:
+            elif key in ('href', 'src', 'poster') and value:
                 url = urlsplit(value)
                 if not url.scheme and not url.netloc and url.path:
                     if url.path != 'index.html' and url.path not in PROJECTS[self.lang]:

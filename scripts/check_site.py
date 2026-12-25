@@ -42,7 +42,7 @@ class Links(HTMLParser):
             self.alternates[attrs.get('hreflang')] = attrs.get('href')
         if "id" in attrs:
             self.ids.append(attrs["id"])
-        for attr in ("href", "src"):
+        for attr in ("href", "src", "poster"):
             if attr in attrs:
                 self.targets.append(attrs[attr])
         if attrs.get('srcset'):

@@ -47,7 +47,8 @@
       "assets/BankDWHStudio/01-top5-wire-customers-desktop.png",
       "assets/PWA-Kit/feature_graphic.jpg",
       "assets/PWA-Invite-Console/card.jpg",
-      "assets/ScreenshotKit/feature-graphic.png"
+      "assets/ScreenshotKit/feature-graphic.png",
+      "assets/Hopernova/feature-graphic.png"
     ]
   },
   "encoder": {
@@ -196,7 +197,7 @@
       ]
     },
     "assets/Plate/bitey-hero.png": {
-      "sha256": "09f8dae0dfccc8835fa472aa20d7c7590b8e869b516467aedda79cc58a1a261c",
+      "sha256": "3b0dbe931cc4ff596abc091eb34eba9d4a17ce7356656857df27c5e2fe97b0a0",
       "width": 1024,
       "height": 500,
       "variants": [
@@ -204,29 +205,29 @@
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-320.webp",
           "width": 320,
           "height": 156,
-          "bytes": 7704,
-          "sha256": "6e5e81e1173f6b129b7bc0602438c05eb2819cb3b07e694178b3afbf49cb2044"
+          "bytes": 10478,
+          "sha256": "ed0e32196c09c892a66cbdf79f251bbbf536ba309140c2f82f63d5e5efdeb46f"
         },
         {
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-640.webp",
           "width": 640,
           "height": 312,
-          "bytes": 17054,
-          "sha256": "1171633fcd3fda5a5f9964399e466ce998964add4aebbe3753d382699a96eef6"
+          "bytes": 29722,
+          "sha256": "63f2aa137d978c8508e6b46e894d562c8880239b45c5c367a115e3c848151262"
         },
         {
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-960.webp",
           "width": 960,
           "height": 469,
-          "bytes": 26320,
-          "sha256": "8f252b75c483e95719ee57699d8272c9dd93126ae2eb0472c3efac69e088b6ec"
+          "bytes": 56898,
+          "sha256": "743b1c4f390d2a96bb8f946f7f345a4c7882b85e58fbe074880e73db780eebc3"
         },
         {
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-1024.webp",
           "width": 1024,
           "height": 500,
-          "bytes": 28116,
-          "sha256": "7c3f175421bcec7b997236c0ba975fa6cc23086d8f72b6d5a2df5b9da0a83b7c"
+          "bytes": 63790,
+          "sha256": "404da3de4351933d76e8ea64b57d607a2361d34230bd8232dd90cbd980ea2412"
         }
       ]
     },
@@ -266,7 +267,7 @@
       ]
     },
     "assets/PaleBlueDot/feature-graphic.png": {
-      "sha256": "dea8edc54c0fc0dfc018ad09df2b591a2e30b1c14bc296a816ee708b5bff2c12",
+      "sha256": "88da1f35bab4fc1ef450f3b940602452faee51579102d9df8813892888ac895a",
       "width": 1024,
       "height": 500,
       "variants": [
@@ -274,29 +275,29 @@
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-320.webp",
           "width": 320,
           "height": 156,
-          "bytes": 7958,
-          "sha256": "eec995d39a51c6ce10e1f256ed295c0580497a210f4ee8c32cb12828af07979a"
+          "bytes": 7848,
+          "sha256": "562a0935ff2bc1031e97c25ec3cfcc369b491476402bc23aecf8257bbf78365c"
         },
         {
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-640.webp",
           "width": 640,
           "height": 312,
-          "bytes": 21844,
-          "sha256": "8991148e68748ef705610fb6137cafc87b81fca5a5d265fbb3221550609fae80"
+          "bytes": 21324,
+          "sha256": "a185ed029cb095f4d8da1cbca305b6065f98741dc75314d32f01b819f5513f7c"
         },
         {
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-960.webp",
           "width": 960,
           "height": 469,
-          "bytes": 37980,
-          "sha256": "032b67675f11a91afdca1328e6a65f300bd1f63533dc3540cbb4807d498513f8"
+          "bytes": 36980,
+          "sha256": "c360dd881824e4377a65c31ca334e04cfe6224e54931462088da8be1a2b7460a"
         },
         {
           "path": "assets/optimized/palebluedot-feature-graphic-136fde38-1024.webp",
           "width": 1024,
           "height": 500,
-          "bytes": 42124,
-          "sha256": "6573ddd2704e031f4ce24081ac72c6d0c37be3761b02319218ecaa84d6101d1c"
+          "bytes": 41058,
+          "sha256": "ed44c01be43d61458d1541b89055a35433e8aea193e8cb682935ac7a89c4041c"
         }
       ]
     },
@@ -1200,6 +1201,41 @@
           "height": 500,
           "bytes": 35746,
           "sha256": "d94cdd22506eb9f8f8d487d5762643fdc2c0e223fc4323a1a7899130c521d373"
+        }
+      ]
+    },
+    "assets/Hopernova/feature-graphic.png": {
+      "sha256": "3fc0c5869d988fa1fc129bb29061f3c1d65fef2471bc6a524b54d3920de755a7",
+      "width": 1024,
+      "height": 500,
+      "variants": [
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-320.webp",
+          "width": 320,
+          "height": 156,
+          "bytes": 11390,
+          "sha256": "200d2b51de448fe531f62ee4e4f504b84ada7bc32e324eb68f9f4084e52a37c5"
+        },
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-640.webp",
+          "width": 640,
+          "height": 312,
+          "bytes": 31552,
+          "sha256": "f3e870e735f5d0235bf1ada2461779461d87a205a0e0081aac42e9fbace4458a"
+        },
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-960.webp",
+          "width": 960,
+          "height": 469,
+          "bytes": 52806,
+          "sha256": "6bd0779c9ab6cec45981ff70534b8cee81533ba0f573fc0067f58ceba3226c1c"
+        },
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-1024.webp",
+          "width": 1024,
+          "height": 500,
+          "bytes": 57738,
+          "sha256": "019958ef03614014f5caeb98efff74934466cde9ac91906a0e9d5138f3afffd6"
         }
       ]
     }
