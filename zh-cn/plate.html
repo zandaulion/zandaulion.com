@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against Bitey release materials on 2026-10-27: phone 1.1.8 live; Wear OS prepared for 1.1.9. -->
+    <!-- Content checked against Bitey release materials on 2026-12-25 (commit ee138fb): phone 1.1.14 and watch 1.0.8 in review; screenshots retaken for 1.1.14. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Bitey — Android 的私人食物日志。拍摄或描述膳食、跟踪营养和体重，并认识 Wear OS 伴侣。">
@@ -77,7 +77,7 @@
 <p>Bitey（原Plate）是日常饮食的私人美食日志。拍摄一顿饭，用几句话描述它，搜索食物，扫描条形码，或者重复你经常吃的东西。与小恐龙为伴，记录卡路里、蛋白质、碳水化合物、脂肪和纤维。</p>
 <p>照片和文字估算是一个起点：在保存之前检查食物并调整份量。 Bitey 帮助您轻松坚持记录饮食，没有好坏食物，也无需称重每一克。</p>
 
-                <p>Android 应用“Bitey — 私密饮食记录”把日记保存在你的手机上，没有账号，也没有服务器保存你的记录。可以手动添加食物、扫描条码或记录快捷小食，体重、趋势和备份也都留在设备上。Bitey AI 是一项可选订阅，可以读取餐食照片或你输入的描述，每个估算在保存前都由你查看和调整。</p>
+                <p>Android 应用“Bitey — 私密饮食记录”把日记保存在你的手机上，没有账号，也没有服务器保存你的记录。可以手动添加食物、扫描条码或记录快捷小食，体重、趋势和备份也都留在设备上。Bitey AI 每天可免费读取两次，需要更多可以订阅，可以读取餐食照片或你输入的描述，每个估算在保存前都由你查看和调整。</p>
 
                 <h2>Android 版 Bitey</h2>
                 <p class="platform-status">Android 应用已在 Google Play 上架。</p>
@@ -90,14 +90,18 @@
                     <img src="../assets/Plate/android/04-estimate.png" alt="查看 Bitey AI 对鸡肉沙拉卷和一杯拿铁的估算，份量可调整" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                     <img src="../assets/Plate/android/05-search.png" alt="在内置食物表中搜索三文鱼" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                     <img src="../assets/Plate/android/06-trends.png" alt="30 天的体重和摄入趋势，与消耗对比" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
-                    <img src="../assets/Plate/android/07-privacy.png" alt="Bitey AI 订阅、饮食开关和隐私设置" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
+                    <img src="../assets/Plate/android/07-privacy.png" alt="设置：Bitey AI 的免费读取和订阅、饮食开关和隐私" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                     <img src="../assets/Plate/android/08-welcome.png" alt="Bitey 的欢迎：没有好或坏的食物，并且可选的配置文件保存在您的手机上" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                 </div>
-                <h3>平板上</h3>
-                <p>在更宽的屏幕上，您的一天分为两栏，在您的膳食旁边显示总计、体重和快餐。</p>
+                <h3>在平板或折叠屏手机上</h3>
+                <p>在更宽的屏幕上，包括展开的折叠屏手机，你的一天会分成两栏显示，合计、体重和快捷小食放在餐食旁边。折叠后，外屏使用手机布局。</p>
                 <div class="gallery-grid gallery-flows">
                     <img src="../assets/Plate/android/tablet-day.png" alt="平板电脑上的 Bitey：每日总计和膳食日记旁边的快餐" class="gallery-img" loading="lazy" decoding="async" width="2560" height="1600">
                     <img src="../assets/Plate/android/tablet-welcome.png" alt="Bitey 在平板电脑上的欢迎，并解释了可选配置文件" class="gallery-img" loading="lazy" decoding="async" width="2560" height="1600">
+                </div>
+                <div class="gallery-grid gallery-flows" style="grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);">
+                    <img src="../assets/Plate/android/foldable-day.png" alt="展开的折叠屏手机上的 Bitey：一天分两栏显示，餐食在合计旁边" class="gallery-img" loading="lazy" decoding="async" width="2076" height="2076">
+                    <img src="../assets/Plate/android/foldable-cover-day.png" alt="折叠手机外屏上的 Bitey：一天" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1728">
                 </div>
                 <h3>安卓功能</h3>
                 <ul>
@@ -106,13 +110,14 @@
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>📸 Bitey AI 读取照片：</strong> 拍下一餐或从相册选择照片，即可得到其中的食物、份量和热量，供你检查和保存。它能数清葡萄、坚果等散装食物，还能对比剩余食物的照片，算出你吃了多少。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>✍️ 或描述这一餐：</strong> 输入你吃了什么，Bitey AI 会估算热量、蛋白质、碳水化合物和脂肪。保存前你可以查看和调整每种食物。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🔄 “吃的不是这个？”：</strong> 告诉 Bitey AI 这道菜实际是什么，它会重新读取同一张照片。</li>
+                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>📝 照片 + 备注：</strong> 拍照后，点按“添加备注”，告诉 Bitey AI 照片里看不到的东西，比如藏起来的馅料或酱汁下面的米饭。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🥗 按需考虑饮食习惯：</strong> 可选设置允许 Bitey AI 在可能有两种做法的菜肴上考虑素食、纯素或鱼素饮食。除非你开启，否则保持关闭。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🔎 免费方式：</strong> 搜索内置的 16,000 多种食物，常见食物和菜肴都有你的语言的名称；也可以扫描条码，或输入标签上的数值，Bitey 会为该条码记住这些数值。只有在你同意通过 Open Food Facts 查询时，条码才会离开手机。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🏠 今天一览：</strong> 可调整大小的主屏幕小部件显示卡路里、宏量和纤维，并带有照片、条形码和输入按钮。添加“用餐照片快速设置”磁贴或使用应用程序图标的快捷方式开始记录。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🔁您平时的饮食：</strong> 只需轻按一下即可保存快餐并再次记录上一顿饭。</li>
-                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🦖 更友善的伴侣：</strong> 简短的欢迎语可以帮助您开始使用，您的个人资料是可选的，Bitey 可以让美食评论保持鼓励。有 12 种语言版本。</li>
+                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🦖 更友善的伴侣：</strong> Bitey 现在每种心情都是手绘水彩画。 简短的欢迎语可以帮助您开始使用，您的个人资料是可选的，Bitey 可以让美食评论保持鼓励。有 12 种语言版本。</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>⚖️ 体重与备份：</strong> 记录体重，查看饮食和体重趋势，换手机时备份或恢复数据。</li>
-                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>💳 Bitey AI 订阅：</strong> 通过 Google Play 购买和管理，首月免费。第一张照片或第一段描述离开手机前，Bitey 会征求你的同意，你可以在设置中撤回。</li>
+                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>💳 免费读取或订阅：</strong> Bitey AI 每天提供两次免费读取。需要更多时，可在 Google Play 按月或按年订阅，首月免费。第一张照片或第一段描述离开手机前，Bitey 会征求你的同意，你可以在设置中撤回。</li>
                 </ul>
 
                 <h2>Wear OS 上的 Bitey</h2>
