@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr-FR" data-theme="light" dir="ltr">
 <head>
-    <!-- Content checked against Bitey release materials on 2026-10-27: phone 1.1.8 live; Wear OS prepared for 1.1.9. -->
+    <!-- Content checked against Bitey release materials on 2026-12-25 (commit ee138fb): phone 1.1.14 and watch 1.0.8 in review; screenshots retaken for 1.1.14. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Bitey — un journal alimentaire privé pour Android. Photographiez ou décrivez les repas, suivez la nutrition et le poids et rencontrez le compagnon Wear OS.">
@@ -77,7 +77,7 @@
 <p>Bitey (anciennement Plate) est un journal alimentaire privé pour les repas quotidiens. Photographiez un repas, décrivez-le en quelques mots, recherchez un aliment, scannez un code-barres ou répétez quelque chose que vous mangez souvent. Gardez une trace des calories, des protéines, des glucides, des graisses et des fibres, avec un petit dinosaure pour compagnie.</p>
 <p>Les estimations de photos et de textes sont un point de départ : vérifiez les aliments et ajustez les portions avant de les enregistrer. Bitey est construit autour d'un journal que vous pouvez suivre, sans bons ou mauvais aliments et sans avoir besoin de peser chaque gramme.</p>
 
-                <p>L'application Android, Bitey — Journal alimentaire privé, garde le journal sur votre téléphone, sans compte et sans serveur qui conserve votre suivi. Ajoutez des aliments à la main, par code-barres ou comme petite collation, et gardez pesées, tendances et sauvegardes sur l'appareil. Bitey AI, un abonnement facultatif, lit la photo d'un repas ou une description que vous tapez, et vous vérifiez et ajustez chaque estimation avant de l'enregistrer.</p>
+                <p>L'application Android, Bitey — Journal alimentaire privé, garde le journal sur votre téléphone, sans compte et sans serveur qui conserve votre suivi. Ajoutez des aliments à la main, par code-barres ou comme petite collation, et gardez pesées, tendances et sauvegardes sur l'appareil. Bitey AI, avec deux analyses gratuites par jour et un abonnement pour davantage, lit la photo d'un repas ou une description que vous tapez, et vous vérifiez et ajustez chaque estimation avant de l'enregistrer.</p>
 
                 <h2>Bitey pour Android</h2>
                 <p class="platform-status">L'application Android est disponible sur Google Play.</p>
@@ -90,14 +90,18 @@
                     <img src="../assets/Plate/android/04-estimate.png" alt="Vérifier l&#x27;estimation de Bitey AI pour un wrap au poulet et un latte, avec des portions ajustables" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                     <img src="../assets/Plate/android/05-search.png" alt="Rechercher du saumon dans la table d&#x27;aliments intégrée" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                     <img src="../assets/Plate/android/06-trends.png" alt="Tendances du poids et des apports sur 30 jours, face à ce que vous brûlez" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
-                    <img src="../assets/Plate/android/07-privacy.png" alt="Réglages de l&#x27;abonnement Bitey AI, du choix de régime et de la confidentialité" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
+                    <img src="../assets/Plate/android/07-privacy.png" alt="Réglages : les analyses gratuites et l&#x27;abonnement Bitey AI, le réglage du régime et la confidentialité" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                     <img src="../assets/Plate/android/08-welcome.png" alt="L&#x27;accueil de Bitey : pas de bons ou de mauvais aliments, et un profil optionnel conservé sur votre téléphone" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1920">
                 </div>
-                <h3>Sur tablette</h3>
-                <p>Sur des écrans plus larges, votre journée s'ouvre sur deux colonnes, avec les totaux, le poids et les bouchées rapides à côté de vos repas.</p>
+                <h3>Sur une tablette ou un pliable</h3>
+                <p>Sur les écrans plus larges, y compris un téléphone pliable ouvert, votre journée s'affiche sur deux colonnes, avec les totaux, le poids et les collations à côté de vos repas. Plié, l'écran extérieur reçoit la disposition du téléphone.</p>
                 <div class="gallery-grid gallery-flows">
                     <img src="../assets/Plate/android/tablet-day.png" alt="Bitey sur une tablette : totaux quotidiens et extraits rapides à côté du journal des repas" class="gallery-img" loading="lazy" decoding="async" width="2560" height="1600">
                     <img src="../assets/Plate/android/tablet-welcome.png" alt="Accueil de Bitey sur tablette, avec le profil optionnel expliqué" class="gallery-img" loading="lazy" decoding="async" width="2560" height="1600">
+                </div>
+                <div class="gallery-grid gallery-flows" style="grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);">
+                    <img src="../assets/Plate/android/foldable-day.png" alt="Bitey sur un téléphone pliable ouvert : la journée sur deux colonnes, les repas à côté des totaux" class="gallery-img" loading="lazy" decoding="async" width="2076" height="2076">
+                    <img src="../assets/Plate/android/foldable-cover-day.png" alt="Bitey sur l&#x27;écran extérieur d&#x27;un téléphone plié : la journée" class="gallery-img" loading="lazy" decoding="async" width="1080" height="1728">
                 </div>
                 <h3>Fonctionnalités Android</h3>
                 <ul>
@@ -106,13 +110,14 @@
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>📸 Bitey AI lit vos photos :</strong> Photographiez un repas, ou choisissez-en un dans votre galerie, et obtenez ses aliments, portions et calories à vérifier et enregistrer. Il compte les aliments en vrac comme le raisin ou les noix, et peut comparer une photo des restes pour savoir combien vous avez mangé.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>✍️ Ou décrivez le repas :</strong> Tapez ce que vous avez mangé et Bitey AI estime les calories, protéines, glucides et lipides. Vous vérifiez et ajustez chaque aliment avant d'enregistrer.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🔄 « Pas ce que vous avez mangé ? » :</strong> Dites à Bitey AI ce qu'était vraiment un plat, et il relit la même photo.</li>
+                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>📝 Photo + note :</strong> Après une photo, touchez Ajouter une note pour dire à Bitey AI ce que l'image ne montre pas, comme une garniture cachée ou du riz sous la sauce.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🥗 Votre régime, si vous voulez :</strong> Un réglage facultatif permet à Bitey AI de tenir compte d'un régime végétarien, végan ou pescétarien pour les plats qui pourraient se préparer de deux façons. Il reste désactivé tant que vous ne l'activez pas.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🔎 Des accès gratuits :</strong> Cherchez dans une table intégrée de plus de 16 000 aliments, avec les aliments et plats courants nommés dans votre langue, scannez un code-barres ou tapez les valeurs d'une étiquette, que Bitey retient pour ce code-barres. Un code-barres ne quitte le téléphone que si vous acceptez une recherche Open Food Facts.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🏠 Aujourd'hui en un coup d'œil :</strong> Un widget redimensionnable sur l'écran d'accueil affiche les calories, les macros et les fibres, avec les boutons Photo, Code-barres et Saisie. Ajoutez la vignette Paramètres rapides de la photo de repas ou utilisez les raccourcis de l'icône de l'application pour démarrer la journalisation.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🔁Vos repas habituels :</strong> Enregistrez des bouchées rapides et enregistrez à nouveau un repas précédent en un seul clic.</li>
-                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🦖 Un compagnon plus gentil :</strong> Un bref accueil vous aide à démarrer, votre profil est facultatif et Bitey continue d'encourager les commentaires culinaires. Disponible en 12 langues.</li>
+                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>🦖 Un compagnon plus gentil :</strong> Bitey est désormais peint à la main à l'aquarelle, dans toutes ses humeurs. Un bref accueil vous aide à démarrer, votre profil est facultatif et Bitey continue d'encourager les commentaires culinaires. Disponible en 12 langues.</li>
                     <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>⚖️ Pesées et sauvegardes :</strong> Notez votre poids, suivez vos tendances d'alimentation et de poids, et sauvegardez ou restaurez vos données quand vous changez de téléphone.</li>
-                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>💳 Abonnement Bitey AI :</strong> Acheté et géré via Google Play, avec le premier mois gratuit. Bitey demande votre accord avant que la première photo ou description ne quitte votre téléphone, et vous pouvez le retirer dans les Réglages.</li>
+                    <li style="color: var(--text-muted); margin-bottom: 8px;"><strong>💳 Analyses gratuites ou abonnement :</strong> Bitey AI vous offre deux analyses gratuites par jour. Pour davantage, abonnez-vous au mois ou à l'année sur Google Play, avec le premier mois gratuit. Bitey demande votre accord avant que la première photo ou description ne quitte votre téléphone, et vous pouvez le retirer dans les Réglages.</li>
                 </ul>
 
                 <h2>Bitey sur Wear OS</h2>
