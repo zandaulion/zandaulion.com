@@ -47,7 +47,8 @@
       "assets/BankDWHStudio/01-top5-wire-customers-desktop.png",
       "assets/PWA-Kit/feature_graphic.jpg",
       "assets/PWA-Invite-Console/card.jpg",
-      "assets/ScreenshotKit/feature-graphic.png"
+      "assets/ScreenshotKit/feature-graphic.png",
+      "assets/Hopernova/feature-graphic.png"
     ]
   },
   "encoder": {
@@ -1200,6 +1201,41 @@
           "height": 500,
           "bytes": 35746,
           "sha256": "d94cdd22506eb9f8f8d487d5762643fdc2c0e223fc4323a1a7899130c521d373"
+        }
+      ]
+    },
+    "assets/Hopernova/feature-graphic.png": {
+      "sha256": "3fc0c5869d988fa1fc129bb29061f3c1d65fef2471bc6a524b54d3920de755a7",
+      "width": 1024,
+      "height": 500,
+      "variants": [
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-320.webp",
+          "width": 320,
+          "height": 156,
+          "bytes": 11390,
+          "sha256": "200d2b51de448fe531f62ee4e4f504b84ada7bc32e324eb68f9f4084e52a37c5"
+        },
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-640.webp",
+          "width": 640,
+          "height": 312,
+          "bytes": 31552,
+          "sha256": "f3e870e735f5d0235bf1ada2461779461d87a205a0e0081aac42e9fbace4458a"
+        },
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-960.webp",
+          "width": 960,
+          "height": 469,
+          "bytes": 52806,
+          "sha256": "6bd0779c9ab6cec45981ff70534b8cee81533ba0f573fc0067f58ceba3226c1c"
+        },
+        {
+          "path": "assets/optimized/hopernova-feature-graphic-259ff61c-1024.webp",
+          "width": 1024,
+          "height": 500,
+          "bytes": 57738,
+          "sha256": "019958ef03614014f5caeb98efff74934466cde9ac91906a0e9d5138f3afffd6"
         }
       ]
     }
