@@ -197,7 +197,7 @@
       ]
     },
     "assets/Plate/bitey-hero.png": {
-      "sha256": "09f8dae0dfccc8835fa472aa20d7c7590b8e869b516467aedda79cc58a1a261c",
+      "sha256": "3b0dbe931cc4ff596abc091eb34eba9d4a17ce7356656857df27c5e2fe97b0a0",
       "width": 1024,
       "height": 500,
       "variants": [
@@ -205,29 +205,29 @@
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-320.webp",
           "width": 320,
           "height": 156,
-          "bytes": 7704,
-          "sha256": "6e5e81e1173f6b129b7bc0602438c05eb2819cb3b07e694178b3afbf49cb2044"
+          "bytes": 10478,
+          "sha256": "ed0e32196c09c892a66cbdf79f251bbbf536ba309140c2f82f63d5e5efdeb46f"
         },
         {
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-640.webp",
           "width": 640,
           "height": 312,
-          "bytes": 17054,
-          "sha256": "1171633fcd3fda5a5f9964399e466ce998964add4aebbe3753d382699a96eef6"
+          "bytes": 29722,
+          "sha256": "63f2aa137d978c8508e6b46e894d562c8880239b45c5c367a115e3c848151262"
         },
         {
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-960.webp",
           "width": 960,
           "height": 469,
-          "bytes": 26320,
-          "sha256": "8f252b75c483e95719ee57699d8272c9dd93126ae2eb0472c3efac69e088b6ec"
+          "bytes": 56898,
+          "sha256": "743b1c4f390d2a96bb8f946f7f345a4c7882b85e58fbe074880e73db780eebc3"
         },
         {
           "path": "assets/optimized/plate-bitey-hero-9d3baf84-1024.webp",
           "width": 1024,
           "height": 500,
-          "bytes": 28116,
-          "sha256": "7c3f175421bcec7b997236c0ba975fa6cc23086d8f72b6d5a2df5b9da0a83b7c"
+          "bytes": 63790,
+          "sha256": "404da3de4351933d76e8ea64b57d607a2361d34230bd8232dd90cbd980ea2412"
         }
       ]
     },
