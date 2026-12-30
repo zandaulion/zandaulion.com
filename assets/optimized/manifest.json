@@ -1205,7 +1205,7 @@
       ]
     },
     "assets/Hopernova/feature-graphic.png": {
-      "sha256": "3fc0c5869d988fa1fc129bb29061f3c1d65fef2471bc6a524b54d3920de755a7",
+      "sha256": "1e18739147715cf3ee045c557b6319e16a3876af52697282c80bf1cab4993923",
       "width": 1024,
       "height": 500,
       "variants": [
@@ -1213,29 +1213,29 @@
           "path": "assets/optimized/hopernova-feature-graphic-259ff61c-320.webp",
           "width": 320,
           "height": 156,
-          "bytes": 11390,
-          "sha256": "200d2b51de448fe531f62ee4e4f504b84ada7bc32e324eb68f9f4084e52a37c5"
+          "bytes": 14870,
+          "sha256": "e3543d35f2d453851d97cdb927b9f34e1e52e3b5c9c16383b52ff7c30b6a1d9c"
         },
         {
           "path": "assets/optimized/hopernova-feature-graphic-259ff61c-640.webp",
           "width": 640,
           "height": 312,
-          "bytes": 31552,
-          "sha256": "f3e870e735f5d0235bf1ada2461779461d87a205a0e0081aac42e9fbace4458a"
+          "bytes": 38622,
+          "sha256": "bd0f943e1450d820c6a2dedd8c1e4ada3527331955eccba86d70edb7dc4c7449"
         },
         {
           "path": "assets/optimized/hopernova-feature-graphic-259ff61c-960.webp",
           "width": 960,
           "height": 469,
-          "bytes": 52806,
-          "sha256": "6bd0779c9ab6cec45981ff70534b8cee81533ba0f573fc0067f58ceba3226c1c"
+          "bytes": 66168,
+          "sha256": "4ac901fc28dd7e0c1c0a04bf502776b1d86c62d9f14007fa2ad8fd70f1450cb1"
         },
         {
           "path": "assets/optimized/hopernova-feature-graphic-259ff61c-1024.webp",
           "width": 1024,
           "height": 500,
-          "bytes": 57738,
-          "sha256": "019958ef03614014f5caeb98efff74934466cde9ac91906a0e9d5138f3afffd6"
+          "bytes": 71394,
+          "sha256": "791cce92c35d60f4987f1ea784cb802a92c4864ad1d76df18dd7802e2be6ef6d"
         }
       ]
     }
