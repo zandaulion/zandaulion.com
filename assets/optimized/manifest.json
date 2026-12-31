@@ -31,7 +31,6 @@
       "assets/Sankey/feature_graphic.jpg",
       "assets/Miscare/hero.jpg",
       "assets/OpenBankingHub/card.jpg",
-      "assets/OpenBankingHub/month-light.jpg",
       "assets/RemarkableWallDashboard/card.jpg",
       "assets/Pandar/card.jpg",
       "assets/GravityWarp/workshop-hero.png",
@@ -613,34 +612,6 @@
           "height": 720,
           "bytes": 67700,
           "sha256": "e383233158999ca342710c15ddc0e97b30ce656e994d28fc43cdfe7c23b09f34"
-        }
-      ]
-    },
-    "assets/OpenBankingHub/month-light.jpg": {
-      "sha256": "9ebe67d390541b6fc83645be3dae2453fe39dfe93ac1c3517e91632166851647",
-      "width": 824,
-      "height": 1830,
-      "variants": [
-        {
-          "path": "assets/optimized/openbankinghub-month-light-d356d5bd-320.webp",
-          "width": 320,
-          "height": 711,
-          "bytes": 29618,
-          "sha256": "6c068b122da939c24c8d65df27269f13d38c5f0ea5e5e52094a7ad9340f48eeb"
-        },
-        {
-          "path": "assets/optimized/openbankinghub-month-light-d356d5bd-640.webp",
-          "width": 640,
-          "height": 1421,
-          "bytes": 71376,
-          "sha256": "6305371df61439a46efaf2504ceadbe1dc7d421605386a9718c9d4817068e134"
-        },
-        {
-          "path": "assets/optimized/openbankinghub-month-light-d356d5bd-824.webp",
-          "width": 824,
-          "height": 1830,
-          "bytes": 98696,
-          "sha256": "77f324f08f23b29d8ea331711c6bde95dda9a83c0874104a376235dfb8715bf7"
         }
       ]
     },

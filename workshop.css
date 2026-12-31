@@ -60,12 +60,12 @@ h1 em { font-family: Georgia, serif; font-weight: 400; }
 .feature-kerfloom { background: #e8ecdf; }
 .feature-kerfloom .feature-art { padding: 22px 28px; background: #dbe2cf; }
 .feature-kerfloom .feature-art img { box-shadow: 4px 8px 0 #253f3520; transform: rotate(-4deg); object-fit: cover; }
-.feature-bank { background: #e4e9ed; }
-.feature-bank .feature-art { padding: 22px 28px; background: #d3dce4; }
-.feature-bank .feature-art img { box-shadow: -4px 8px 0 #0b152226; transform: rotate(3deg); border-radius: 6px; object-position: top; }
 .feature-bitey { background: #f1e4d5; }
 .feature-bitey .feature-art { background: #10291d; height: auto; aspect-ratio: 1024 / 500; }
 .feature-bitey .feature-art img { object-fit: contain; }
+.feature-hopernova { background: #e9e5f1; }
+.feature-hopernova .feature-art { background: #0d0f1f; height: auto; aspect-ratio: 1024 / 500; }
+.feature-hopernova .feature-art img { object-fit: contain; }
 .feature-copy { padding: 23px; flex: 1; display: flex; flex-direction: column; }
 .project-type { font-size: 10px; letter-spacing: 1.3px; }
 .feature h3 { font-size: 27px; letter-spacing: -.7px; margin: 6px 0 9px; font-weight: 500; }
