@@ -291,3 +291,20 @@ html[lang="zh-CN"] .intro h1, html[lang="ja-JP"] .intro h1, html[lang="ko-KR"] .
   .theme-toggle { grid-row: 1; grid-column: 2; width: 36px; height: 36px; }
   .language-picker { grid-column: 3; }
 }
+
+/* Floating coffee sticker: a little cup with rising steam, bottom corner. */
+.coffee-float { position: fixed; inset-inline-end: 22px; bottom: 22px; z-index: 20; display: flex; align-items: center; height: 56px; padding: 0 10px; border-radius: 30px; background: var(--print); color: var(--print-ink); border: 1px solid var(--line); box-shadow: 0 10px 26px var(--shadow), 3px 4px 0 #c4502d33; text-decoration: none; transform: rotate(-7deg); transition: transform .25s; }
+.coffee-cup { display: grid; place-items: center; width: 36px; height: 36px; color: var(--print-ink); animation: coffee-bob 4.5s ease-in-out infinite; }
+.coffee-cup svg { width: 32px; height: 32px; overflow: visible; }
+.coffee-cup .steam { stroke: #c4502d; animation: coffee-steam 2.6s ease-in-out infinite; }
+.coffee-cup .s2 { animation-delay: 1.3s; }
+.coffee-label { max-width: 0; overflow: hidden; white-space: nowrap; font-size: 13px; font-weight: 500; transition: max-width .35s ease, padding .35s ease; }
+.coffee-float:hover, .coffee-float:focus-visible { transform: rotate(0deg) translateY(-3px); }
+.coffee-float:hover .coffee-label, .coffee-float:focus-visible .coffee-label { max-width: 260px; padding-inline: 6px 8px; }
+@keyframes coffee-bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-3px) rotate(4deg); } }
+@keyframes coffee-steam { 0% { opacity: 0; transform: translateY(3px); } 35% { opacity: 1; } 100% { opacity: 0; transform: translateY(-6px); } }
+.footer { padding-bottom: 96px; }
+@media (max-width: 700px) {
+  .coffee-float { inset-inline-end: 14px; bottom: 14px; height: 50px; padding: 0 7px; }
+  .footer { padding-bottom: 84px; }
+}

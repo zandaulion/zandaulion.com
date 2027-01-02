@@ -38,6 +38,11 @@ class WorkshopFooter extends HTMLElement {
 }
 customElements.define('portfolio-footer', WorkshopFooter);
 
+// A small floating coffee sticker, so support is easy to find on every page.
+if (!document.querySelector('.coffee-float')) {
+  document.body.insertAdjacentHTML('beforeend', `<a class="coffee-float" href="https://ko-fi.com/P7K6214YH8" target="_blank" rel="noopener noreferrer"><span class="coffee-cup" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="steam s1" d="M15 12c-2-2.5 2-4 0-7"/><path class="steam s2" d="M21 12c-2-2.5 2-4 0-7"/><path d="M9 17h20v7a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8z"/><path d="M29 19h2.5a3.5 3.5 0 0 1 0 7H28"/><path d="M7 35h24"/></svg></span><span class="coffee-label">${safeText(projectLocale.coffee)} ↗</span></a>`);
+}
+
 const gallery = [...document.querySelectorAll('.gallery-img')];
 if (gallery.length) {
   const dialog = document.createElement('dialog');
