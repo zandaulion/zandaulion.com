@@ -68,19 +68,22 @@ document.addEventListener('DOMContentLoaded', () => {
     // Observe theme changes to update chart text color
     const themeObserver = new MutationObserver((mutations) => {
         mutations.forEach((mutation) => {
-            if (mutation.attributeName === 'data-theme') {
+            if (mutation.attributeName === 'data-scheme') {
                 updateChart();
             }
         });
     });
     themeObserver.observe(document.documentElement, { attributes: true });
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => updateChart());
 
     function updateChart() {
         // Save to localStorage
         localStorage.setItem('sankey_nodes', JSON.stringify(nodes));
         localStorage.setItem('sankey_links', JSON.stringify(links));
 
-        const isLightMode = document.documentElement.getAttribute('data-theme') === 'light';
+        // Follow the site theme: a saved choice, else the system setting.
+        const chosenScheme = document.documentElement.getAttribute('data-scheme');
+        const isLightMode = chosenScheme ? chosenScheme === 'light' : !window.matchMedia('(prefers-color-scheme: dark)').matches;
         const textColor = isLightMode ? '#222222' : '#ffffff';
         const watermarkColor = isLightMode ? 'rgba(0, 0, 0, 0.4)' : 'rgba(255, 255, 255, 0.4)';
         const textOutlineColor = isLightMode ? 'rgba(255, 255, 255, 0.8)' : 'rgba(0, 0, 0, 0.8)';

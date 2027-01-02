@@ -16,7 +16,9 @@ class WorkshopHeader extends HTMLElement {
       <header class="site-header wrap">
         <a class="brand" href="${projectHome}" aria-label="${safeText(projectLocale.home)}"><img src="${projectLogo(52)}" srcset="${projectLogo(52)} 52w, ${projectLogo(104)} 104w, ${projectLogo(156)} 156w" sizes="(max-width: 700px) 38px, 52px" alt="" width="43" height="43">Zandaulion<span aria-hidden="true" style="color:var(--orange)">.</span></a>
         <nav aria-label="${safeText(projectLocale.nav)}"><a href="${projectHome}#collection">${safeText(projectLocale.collection)}</a><a href="${projectHome}#about">${safeText(projectLocale.about)}</a><a class="nav-contact" href="mailto:zandaulion@gmail.com">${safeText(projectLocale.hello)} ↗</a></nav>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="${safeText(projectLocale.theme_toggle)}" title="${safeText(projectLocale.theme_toggle)}" hidden><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
       </header>`;
+    window.ZandaulionTheme?.wire();
   }
 }
 customElements.define('portfolio-header', WorkshopHeader);
@@ -94,4 +96,11 @@ if (gallery.length) {
     touchStart = undefined;
   }, { passive: true });
   dialog.querySelector('.gallery-navigation').hidden = gallery.length < 2;
+}
+
+// Every page gets the shared theme script, including pages that do not list it.
+if (!window.ZandaulionTheme && !document.querySelector('script[src*="theme.js"]')) {
+  const themeScript = document.createElement('script');
+  themeScript.src = new URL('theme.js?v=1', projectRoot).href;
+  document.head.append(themeScript);
 }

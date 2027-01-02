@@ -8,14 +8,14 @@
   --nova-card: #e9e5f1; --nova-art: #d8d0ea; --nova-shadow: #2a1f5a2e; }
 /* Night paper: warm dark card stock under a desk lamp, with a faint grain.
    Follows the system setting unless the visitor picks a theme. */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --paper: #1e1c18; --ink: #ece4d2; --muted: #a8a293; --line: #3a372f; --orange: #e5825a; --sage: #272b22;
+@media (prefers-color-scheme: dark) { :root:not([data-scheme="light"]) { color-scheme: dark; --paper: #1e1c18; --ink: #ece4d2; --muted: #a8a293; --line: #3a372f; --orange: #e5825a; --sage: #272b22;
   --body: #c2bba9; --ink-hover: #fff6e3; --dots: #47453b; --dash: #4d4a3f; --print: #efe9dc; --print-ink: #223f35; --sticker: #e5825a;
   --shadow: #0000006b; --pop-shadow: #00000080;
   --grain: radial-gradient(ellipse 90% 520px at 50% -120px, #3b342a99, transparent), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .94 0 0 0 0 .82 .07 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
   --kerf-card: #22271f; --kerf-art: #2b3226; --kerf-shadow: #00000059;
   --bitey-card: #2a231c; --bitey-art: #362c21; --bitey-shadow: #00000059;
   --nova-card: #24212d; --nova-art: #2e293c; --nova-shadow: #00000066; } }
-:root[data-theme="dark"] { color-scheme: dark; --paper: #1e1c18; --ink: #ece4d2; --muted: #a8a293; --line: #3a372f; --orange: #e5825a; --sage: #272b22;
+:root[data-scheme="dark"] { color-scheme: dark; --paper: #1e1c18; --ink: #ece4d2; --muted: #a8a293; --line: #3a372f; --orange: #e5825a; --sage: #272b22;
   --body: #c2bba9; --ink-hover: #fff6e3; --dots: #47453b; --dash: #4d4a3f; --print: #efe9dc; --print-ink: #223f35; --sticker: #e5825a;
   --shadow: #0000006b; --pop-shadow: #00000080;
   --grain: radial-gradient(ellipse 90% 520px at 50% -120px, #3b342a99, transparent), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .94 0 0 0 0 .82 .07 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
@@ -275,17 +275,17 @@ html[lang="zh-CN"] .intro h1, html[lang="ja-JP"] .intro h1, html[lang="ko-KR"] .
 .theme-toggle { display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); }
 .theme-toggle:hover { color: var(--orange); border-color: var(--orange); }
 .theme-toggle svg { width: 17px; height: 17px; }
-.theme-toggle .sun, :root[data-theme="dark"] .theme-toggle .moon { display: none; }
-:root[data-theme="dark"] .theme-toggle .sun { display: block; }
+.theme-toggle .sun, :root[data-scheme="dark"] .theme-toggle .moon { display: none; }
+:root[data-scheme="dark"] .theme-toggle .sun { display: block; }
 .site-header { grid-template-columns: auto 1fr auto auto; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .theme-toggle .moon { display: none; }
-  :root:not([data-theme="light"]) .theme-toggle .sun { display: block; }
-  :root:not([data-theme="light"]) .brand img { filter: brightness(0) invert(.9) sepia(.25); }
-  :root:not([data-theme="light"]) .feature-art img, :root:not([data-theme="light"]) .collection-image img { filter: brightness(.93); }
+  :root:not([data-scheme="light"]) .theme-toggle .moon { display: none; }
+  :root:not([data-scheme="light"]) .theme-toggle .sun { display: block; }
+  :root:not([data-scheme="light"]) .brand img { filter: brightness(0) invert(.9) sepia(.25); }
+  :root:not([data-scheme="light"]) .feature-art img, :root:not([data-scheme="light"]) .collection-image img { filter: brightness(.93); }
 }
-:root[data-theme="dark"] .brand img { filter: brightness(0) invert(.9) sepia(.25); }
-:root[data-theme="dark"] .feature-art img, :root[data-theme="dark"] .collection-image img { filter: brightness(.93); }
+:root[data-scheme="dark"] .brand img { filter: brightness(0) invert(.9) sepia(.25); }
+:root[data-scheme="dark"] .feature-art img, :root[data-scheme="dark"] .collection-image img { filter: brightness(.93); }
 @media (max-width: 700px) {
   .site-header { grid-template-columns: minmax(0, 1fr) auto auto; }
   .theme-toggle { grid-row: 1; grid-column: 2; width: 36px; height: 36px; }
