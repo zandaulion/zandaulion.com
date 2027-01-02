@@ -45,36 +45,3 @@ document.querySelector('#surprise-me').addEventListener('click', () => {
 document.querySelector('#workshop-year').textContent = new Date().getFullYear();
 filterProjects();
 
-// Light/dark toggle. With no saved choice the page follows the system setting;
-// a choice that matches the system is forgotten so it keeps following it.
-(() => {
-  const button = document.querySelector('#theme-toggle');
-  if (!button) return;
-  const root = document.documentElement;
-  const system = window.matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => {
-    const chosen = root.getAttribute('data-theme');
-    return chosen ? chosen === 'dark' : system.matches;
-  };
-  const sync = () => {
-    const dark = isDark();
-    button.setAttribute('aria-pressed', String(dark));
-    if (root.hasAttribute('data-theme')) {
-      document.querySelectorAll('meta[name="theme-color"]').forEach(meta => {
-        meta.setAttribute('content', dark ? '#1e1c18' : '#f7f5ee');
-      });
-    }
-  };
-  button.addEventListener('click', () => {
-    const next = isDark() ? 'light' : 'dark';
-    try {
-      if ((next === 'dark') === system.matches) localStorage.removeItem('theme');
-      else localStorage.setItem('theme', next);
-    } catch (error) { /* Storage may be blocked; the choice lasts for this page. */ }
-    root.setAttribute('data-theme', next);
-    sync();
-  });
-  system.addEventListener('change', sync);
-  button.hidden = false;
-  sync();
-})();

@@ -54,7 +54,8 @@ window.ZandaulionLocales = [
     "privacy": "App privacy & terms",
     "privacy_group": "Privacy policies",
     "terms_group": "Terms of Service",
-    "formerly": "Bitey (formerly Plate)"
+    "formerly": "Bitey (formerly Plate)",
+    "theme_toggle": "Dark mode"
   },
   {
     "lang": "ar",
@@ -140,7 +141,8 @@ window.ZandaulionLocales = [
     "privacy": "خصوصية التطبيقات وشروطها",
     "privacy_group": "سياسات الخصوصية",
     "terms_group": "شروط الخدمة",
-    "formerly": "Bitey (سابقًا Plate)"
+    "formerly": "Bitey (سابقًا Plate)",
+    "theme_toggle": "الوضع الداكن"
   },
   {
     "lang": "zh-CN",
@@ -226,7 +228,8 @@ window.ZandaulionLocales = [
     "privacy": "应用隐私与条款",
     "privacy_group": "隐私政策",
     "terms_group": "服务条款",
-    "formerly": "Bitey（原名 Plate）"
+    "formerly": "Bitey（原名 Plate）",
+    "theme_toggle": "深色模式"
   },
   {
     "lang": "fr-FR",
@@ -312,7 +315,8 @@ window.ZandaulionLocales = [
     "privacy": "Confidentialité et conditions des applications",
     "privacy_group": "Politiques de confidentialité",
     "terms_group": "Conditions d'utilisation",
-    "formerly": "Bitey (anciennement Plate)"
+    "formerly": "Bitey (anciennement Plate)",
+    "theme_toggle": "Mode sombre"
   },
   {
     "lang": "de-DE",
@@ -398,7 +402,8 @@ window.ZandaulionLocales = [
     "privacy": "Datenschutz & Nutzungsbedingungen der Apps",
     "privacy_group": "Datenschutzhinweise",
     "terms_group": "Nutzungsbedingungen",
-    "formerly": "Bitey (ehemals Plate)"
+    "formerly": "Bitey (ehemals Plate)",
+    "theme_toggle": "Dunkelmodus"
   },
   {
     "lang": "hi-IN",
@@ -484,7 +489,8 @@ window.ZandaulionLocales = [
     "privacy": "ऐप की गोपनीयता और शर्तें",
     "privacy_group": "गोपनीयता नीतियाँ",
     "terms_group": "सेवा की शर्तें",
-    "formerly": "Bitey (पहले Plate)"
+    "formerly": "Bitey (पहले Plate)",
+    "theme_toggle": "डार्क मोड"
   },
   {
     "lang": "ja-JP",
@@ -570,7 +576,8 @@ window.ZandaulionLocales = [
     "privacy": "アプリのプライバシーと利用規約",
     "privacy_group": "プライバシーポリシー",
     "terms_group": "利用規約",
-    "formerly": "Bitey（旧称Plate）"
+    "formerly": "Bitey（旧称Plate）",
+    "theme_toggle": "ダークモード"
   },
   {
     "lang": "ko-KR",
@@ -656,7 +663,8 @@ window.ZandaulionLocales = [
     "privacy": "앱 개인정보 및 약관",
     "privacy_group": "개인정보 처리방침",
     "terms_group": "서비스 약관",
-    "formerly": "Bitey (이전 이름: Plate)"
+    "formerly": "Bitey (이전 이름: Plate)",
+    "theme_toggle": "다크 모드"
   },
   {
     "lang": "pt-BR",
@@ -742,7 +750,8 @@ window.ZandaulionLocales = [
     "privacy": "Privacidade e termos dos aplicativos",
     "privacy_group": "Políticas de privacidade",
     "terms_group": "Termos de Serviço",
-    "formerly": "Bitey (antigo Plate)"
+    "formerly": "Bitey (antigo Plate)",
+    "theme_toggle": "Modo escuro"
   },
   {
     "lang": "ro",
@@ -828,7 +837,8 @@ window.ZandaulionLocales = [
     "privacy": "Confidențialitatea și termenii aplicațiilor",
     "privacy_group": "Politici de confidențialitate",
     "terms_group": "Termeni și condiții",
-    "formerly": "Bitey (fostul Plate)"
+    "formerly": "Bitey (fostul Plate)",
+    "theme_toggle": "Mod întunecat"
   },
   {
     "lang": "es-ES",
@@ -914,7 +924,8 @@ window.ZandaulionLocales = [
     "privacy": "Privacidad y términos de las aplicaciones",
     "privacy_group": "Políticas de privacidad",
     "terms_group": "Términos del servicio",
-    "formerly": "Bitey (antes Plate)"
+    "formerly": "Bitey (antes Plate)",
+    "theme_toggle": "Modo oscuro"
   },
   {
     "lang": "uk",
@@ -1000,6 +1011,7 @@ window.ZandaulionLocales = [
     "privacy": "Конфіденційність і умови застосунків",
     "privacy_group": "Політики конфіденційності",
     "terms_group": "Умови використання",
-    "formerly": "Bitey (раніше Plate)"
+    "formerly": "Bitey (раніше Plate)",
+    "theme_toggle": "Темний режим"
   }
 ];
