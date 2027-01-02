@@ -288,5 +288,6 @@ html[lang="zh-CN"] .intro h1, html[lang="ja-JP"] .intro h1, html[lang="ko-KR"] .
 :root[data-theme="dark"] .feature-art img, :root[data-theme="dark"] .collection-image img { filter: brightness(.93); }
 @media (max-width: 700px) {
   .site-header { grid-template-columns: minmax(0, 1fr) auto auto; }
-  .theme-toggle { grid-row: 1; grid-column: 3; width: 36px; height: 36px; }
+  .theme-toggle { grid-row: 1; grid-column: 2; width: 36px; height: 36px; }
+  .language-picker { grid-column: 3; }
 }
